@@ -1,6 +1,6 @@
 CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj: \
- C:\LuaScript-master\src\SciTE\StyleWriter.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\StyleWriter.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/string \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/requires_hosted.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++config.h \
@@ -113,9 +113,9 @@ CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/uses_allocator_args.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/tuple \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/invoke.h \
- C:/LuaScript-master/src/Npp/Scintilla.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Scintilla.h \
  C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdint.h \
  C:/Users/User/Documents/MCF/ucrt64/include/stdint.h \
- C:/LuaScript-master/src/Npp/Sci_Position.h \
- C:\LuaScript-master\src\SciTE\GUI.h \
- C:\LuaScript-master\src\SciTE\StyleWriter.h
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Sci_Position.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\GUI.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\StyleWriter.h

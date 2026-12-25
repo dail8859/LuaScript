@@ -7,7 +7,7 @@ set(CMAKE_DEPENDS_GENERATOR "MinGW Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
-  "C:/LuaScript-master/CMakeLists.txt"
+  "C:/Users/User/Documents/GitHub/LuaScript-0.2/CMakeLists.txt"
   "CMakeFiles/4.4.4/CMakeCCompiler.cmake"
   "CMakeFiles/4.4.4/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.4.4/CMakeRCCompiler.cmake"
@@ -155,7 +155,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
-  "CMakeFiles/lua_static.dir/DependInfo.cmake"
+  "CMakeFiles/lua_dll.dir/DependInfo.cmake"
   "CMakeFiles/lua_winfile.dir/DependInfo.cmake"
   "CMakeFiles/LuaScript.dir/DependInfo.cmake"
   )

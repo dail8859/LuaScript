@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"C:/LuaScript-master/build/cmake_install.cmake"
+		"C:/Users/User/Documents/GitHub/LuaScript-0.2/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

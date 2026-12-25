@@ -1,6 +1,6 @@
 CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj: \
- C:\LuaScript-master\src\Dialogs\Hyperlinks.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\Hyperlinks.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/windows.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw_mac.h \
@@ -292,4 +292,4 @@ CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/winsvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/mcx.h \
  C:/Users/User/Documents/MCF/ucrt64/include/imm.h \
- C:\LuaScript-master\src\Dialogs\Hyperlinks.h
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\Hyperlinks.h

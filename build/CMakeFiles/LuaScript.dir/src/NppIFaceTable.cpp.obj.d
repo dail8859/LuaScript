@@ -1,7 +1,7 @@
 CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj: \
- C:\LuaScript-master\src\NppIFaceTable.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
- C:/LuaScript-master/src/SciTE/IFaceTable.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppIFaceTable.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/IFaceTable.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/vector \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/requires_hosted.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++config.h \
@@ -119,7 +119,7 @@ CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/cerrno \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/charconv.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/basic_string.tcc \
- C:/LuaScript-master/src/Npp/Notepad_plus_msgs.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Notepad_plus_msgs.h \
  C:/Users/User/Documents/MCF/ucrt64/include/windows.h \
  C:/Users/User/Documents/MCF/ucrt64/include/sdkddkver.h \
  C:/Users/User/Documents/MCF/ucrt64/include/excpt.h \
@@ -383,4 +383,4 @@ CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/mcx.h \
  C:/Users/User/Documents/MCF/ucrt64/include/imm.h \
  C:/Users/User/Documents/MCF/ucrt64/include/tchar.h \
- C:/LuaScript-master/src/Npp/menuCmdID.h
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/menuCmdID.h

@@ -1,0 +1,25 @@
+CMakeFiles/lua_dll.dir/src/lua/src/lbitlib.c.obj: \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\lua\src\lbitlib.c \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\lua\src\lprefix.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\lua\src\lua.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/stdarg.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_stdarg.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/vadefs.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_mac.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_secapi.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stddef.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/stddef.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/crtdefs.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\lua\src\luaconf.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/syslimits.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/limits.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\lua\src\lauxlib.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/stdio.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt_wstdio.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt_stdio_config.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_off_t.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\lua\src\lualib.h

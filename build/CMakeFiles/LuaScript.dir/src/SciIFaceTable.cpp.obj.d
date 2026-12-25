@@ -1,8 +1,8 @@
 CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj: \
- C:\LuaScript-master\src\SciIFaceTable.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
- C:\LuaScript-master\src\SciIFaceTable.h \
- C:/LuaScript-master/src/SciTE/IFaceTable.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciIFaceTable.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciIFaceTable.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/IFaceTable.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/vector \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/requires_hosted.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++config.h \

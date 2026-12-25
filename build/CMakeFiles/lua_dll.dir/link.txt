@@ -1,0 +1,3 @@
+C:\Users\User\Documents\MCF\ucrt64\bin\cmake.exe -E rm -f CMakeFiles\lua_dll.dir/objects.a
+C:\Users\User\Documents\MCF\ucrt64\bin\ar.exe qc CMakeFiles\lua_dll.dir/objects.a @CMakeFiles\lua_dll.dir\objects1.rsp
+C:\Users\User\Documents\MCF\ucrt64\bin\gcc.exe -O3 -DNDEBUG -shared -o Lua.dll -Wl,--out-implib,libLua.dll.a -Wl,--major-image-version,0,--minor-image-version,0 -Wl,--whole-archive CMakeFiles\lua_dll.dir/objects.a -Wl,--no-whole-archive @CMakeFiles\lua_dll.dir\linkLibs.rsp

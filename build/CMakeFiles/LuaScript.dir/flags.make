@@ -6,5 +6,5 @@ CXX_DEFINES = -DLuaScript_EXPORTS -DUNICODE -DWIN32 -D_CRT_SECURE_NO_WARNINGS -D
 
 CXX_INCLUDES = @CMakeFiles\LuaScript.dir\includes_CXX.rsp
 
-CXX_FLAGS = -O3 -DNDEBUG -std=c++17 -include C:/LuaScript-master/src/compat_msvc.h
+CXX_FLAGS = -O3 -DNDEBUG -std=c++17 -include C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h
 

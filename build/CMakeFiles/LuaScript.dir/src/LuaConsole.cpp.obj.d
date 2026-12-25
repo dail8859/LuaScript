@@ -1,6 +1,6 @@
 CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj: \
- C:\LuaScript-master\src\LuaConsole.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\LuaConsole.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/sstream \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/requires_hosted.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++config.h \
@@ -181,14 +181,14 @@ CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/stl_tempbuf.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/pstl/glue_algorithm_defs.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/pstl/execution_defs.h \
- C:/LuaScript-master/src/Dialogs/LuaConsole.h \
- C:/LuaScript-master/src/Dialogs/ConsoleDialog.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/LuaConsole.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/ConsoleDialog.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/vector \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/stl_uninitialized.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/stl_vector.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/stl_bvector.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/vector.tcc \
- C:/LuaScript-master/src/Npp/Docking.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Docking.h \
  C:/Users/User/Documents/MCF/ucrt64/include/windows.h \
  C:/Users/User/Documents/MCF/ucrt64/include/sdkddkver.h \
  C:/Users/User/Documents/MCF/ucrt64/include/excpt.h \
@@ -450,24 +450,24 @@ CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/winsvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/mcx.h \
  C:/Users/User/Documents/MCF/ucrt64/include/imm.h \
- C:/LuaScript-master/src/Npp/dockingResource.h \
- C:/LuaScript-master/src/Dialogs/StaticDialog.h \
- C:/LuaScript-master/src/Npp/Notepad_plus_msgs.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/dockingResource.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/StaticDialog.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Notepad_plus_msgs.h \
  C:/Users/User/Documents/MCF/ucrt64/include/tchar.h \
- C:/LuaScript-master/src/Dialogs/Window.h \
- C:/LuaScript-master/src/Npp/Scintilla.h \
- C:/LuaScript-master/src/Npp/Sci_Position.h \
- C:/LuaScript-master/src/SciTE/GUI.h \
- C:/LuaScript-master/src/SciTE/LuaExtension.h \
- C:/LuaScript-master/src/NppExtensionAPI.h \
- C:/LuaScript-master/src/Npp/PluginInterface.h \
- C:/LuaScript-master/src/Npp/Scintilla.h \
- C:/LuaScript-master/src/lua/src/lua.hpp \
- C:/LuaScript-master/src/lua/src/lua.h \
- C:/LuaScript-master/src/lua/src/luaconf.h \
- C:/LuaScript-master/src/lua/src/lualib.h \
- C:/LuaScript-master/src/lua/src/lauxlib.h \
- C:\LuaScript-master\src\SciIFaceTable.h \
- C:/LuaScript-master/src/SciTE/IFaceTable.h \
- C:\LuaScript-master\src\NppIFaceTable.h \
- C:/LuaScript-master/src/Npp/SciLexer.h
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/Window.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Scintilla.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Sci_Position.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/GUI.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/LuaExtension.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/NppExtensionAPI.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/PluginInterface.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Scintilla.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/lua.hpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/lua.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/luaconf.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/lualib.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/lauxlib.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciIFaceTable.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/IFaceTable.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppIFaceTable.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/SciLexer.h

@@ -52,10 +52,10 @@ RM = C:\Users\User\Documents\MCF\ucrt64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\LuaScript-master
+CMAKE_SOURCE_DIR = C:\Users\User\Documents\GitHub\LuaScript-0.2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\LuaScript-master\build
+CMAKE_BINARY_DIR = C:\Users\User\Documents\GitHub\LuaScript-0.2\build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/LuaScript.dir/depend.make
@@ -73,213 +73,213 @@ CMakeFiles/LuaScript.dir/codegen:
 
 CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj: C:/LuaScript-master/src/Dialogs/AboutDialog.cpp
+CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/AboutDialog.cpp
 CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj -MF CMakeFiles\LuaScript.dir\src\Dialogs\AboutDialog.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\Dialogs\AboutDialog.cpp.obj -c C:\LuaScript-master\src\Dialogs\AboutDialog.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj -MF CMakeFiles\LuaScript.dir\src\Dialogs\AboutDialog.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\Dialogs\AboutDialog.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\AboutDialog.cpp
 
 CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\Dialogs\AboutDialog.cpp > CMakeFiles\LuaScript.dir\src\Dialogs\AboutDialog.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\AboutDialog.cpp > CMakeFiles\LuaScript.dir\src\Dialogs\AboutDialog.cpp.i
 
 CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\Dialogs\AboutDialog.cpp -o CMakeFiles\LuaScript.dir\src\Dialogs\AboutDialog.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\AboutDialog.cpp -o CMakeFiles\LuaScript.dir\src\Dialogs\AboutDialog.cpp.s
 
 CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.obj: C:/LuaScript-master/src/Dialogs/ConsoleDialog.cpp
+CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/ConsoleDialog.cpp
 CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.obj -MF CMakeFiles\LuaScript.dir\src\Dialogs\ConsoleDialog.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\Dialogs\ConsoleDialog.cpp.obj -c C:\LuaScript-master\src\Dialogs\ConsoleDialog.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.obj -MF CMakeFiles\LuaScript.dir\src\Dialogs\ConsoleDialog.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\Dialogs\ConsoleDialog.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\ConsoleDialog.cpp
 
 CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\Dialogs\ConsoleDialog.cpp > CMakeFiles\LuaScript.dir\src\Dialogs\ConsoleDialog.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\ConsoleDialog.cpp > CMakeFiles\LuaScript.dir\src\Dialogs\ConsoleDialog.cpp.i
 
 CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/Dialogs/ConsoleDialog.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\Dialogs\ConsoleDialog.cpp -o CMakeFiles\LuaScript.dir\src\Dialogs\ConsoleDialog.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\ConsoleDialog.cpp -o CMakeFiles\LuaScript.dir\src\Dialogs\ConsoleDialog.cpp.s
 
 CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj: C:/LuaScript-master/src/Dialogs/Hyperlinks.cpp
+CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/Hyperlinks.cpp
 CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj -MF CMakeFiles\LuaScript.dir\src\Dialogs\Hyperlinks.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\Dialogs\Hyperlinks.cpp.obj -c C:\LuaScript-master\src\Dialogs\Hyperlinks.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.obj -MF CMakeFiles\LuaScript.dir\src\Dialogs\Hyperlinks.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\Dialogs\Hyperlinks.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\Hyperlinks.cpp
 
 CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\Dialogs\Hyperlinks.cpp > CMakeFiles\LuaScript.dir\src\Dialogs\Hyperlinks.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\Hyperlinks.cpp > CMakeFiles\LuaScript.dir\src\Dialogs\Hyperlinks.cpp.i
 
 CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/Dialogs/Hyperlinks.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\Dialogs\Hyperlinks.cpp -o CMakeFiles\LuaScript.dir\src\Dialogs\Hyperlinks.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\Hyperlinks.cpp -o CMakeFiles\LuaScript.dir\src\Dialogs\Hyperlinks.cpp.s
 
 CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj: C:/LuaScript-master/src/Dialogs/StaticDialog.cpp
+CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/StaticDialog.cpp
 CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj -MF CMakeFiles\LuaScript.dir\src\Dialogs\StaticDialog.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\Dialogs\StaticDialog.cpp.obj -c C:\LuaScript-master\src\Dialogs\StaticDialog.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj -MF CMakeFiles\LuaScript.dir\src\Dialogs\StaticDialog.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\Dialogs\StaticDialog.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\StaticDialog.cpp
 
 CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\Dialogs\StaticDialog.cpp > CMakeFiles\LuaScript.dir\src\Dialogs\StaticDialog.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\StaticDialog.cpp > CMakeFiles\LuaScript.dir\src\Dialogs\StaticDialog.cpp.i
 
 CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\Dialogs\StaticDialog.cpp -o CMakeFiles\LuaScript.dir\src\Dialogs\StaticDialog.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\StaticDialog.cpp -o CMakeFiles\LuaScript.dir\src\Dialogs\StaticDialog.cpp.s
 
 CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.obj: C:/LuaScript-master/src/IFaceTableMixer.cpp
+CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/IFaceTableMixer.cpp
 CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.obj -MF CMakeFiles\LuaScript.dir\src\IFaceTableMixer.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\IFaceTableMixer.cpp.obj -c C:\LuaScript-master\src\IFaceTableMixer.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.obj -MF CMakeFiles\LuaScript.dir\src\IFaceTableMixer.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\IFaceTableMixer.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\IFaceTableMixer.cpp
 
 CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\IFaceTableMixer.cpp > CMakeFiles\LuaScript.dir\src\IFaceTableMixer.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\IFaceTableMixer.cpp > CMakeFiles\LuaScript.dir\src\IFaceTableMixer.cpp.i
 
 CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/IFaceTableMixer.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\IFaceTableMixer.cpp -o CMakeFiles\LuaScript.dir\src\IFaceTableMixer.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\IFaceTableMixer.cpp -o CMakeFiles\LuaScript.dir\src\IFaceTableMixer.cpp.s
 
 CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj: C:/LuaScript-master/src/LuaConsole.cpp
+CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/LuaConsole.cpp
 CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj -MF CMakeFiles\LuaScript.dir\src\LuaConsole.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\LuaConsole.cpp.obj -c C:\LuaScript-master\src\LuaConsole.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.obj -MF CMakeFiles\LuaScript.dir\src\LuaConsole.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\LuaConsole.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\LuaConsole.cpp
 
 CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\LuaConsole.cpp > CMakeFiles\LuaScript.dir\src\LuaConsole.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\LuaConsole.cpp > CMakeFiles\LuaScript.dir\src\LuaConsole.cpp.i
 
 CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/LuaConsole.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\LuaConsole.cpp -o CMakeFiles\LuaScript.dir\src\LuaConsole.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\LuaConsole.cpp -o CMakeFiles\LuaScript.dir\src\LuaConsole.cpp.s
 
 CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj: C:/LuaScript-master/src/LuaScript.cpp
+CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/LuaScript.cpp
 CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj -MF CMakeFiles\LuaScript.dir\src\LuaScript.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\LuaScript.cpp.obj -c C:\LuaScript-master\src\LuaScript.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj -MF CMakeFiles\LuaScript.dir\src\LuaScript.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\LuaScript.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\LuaScript.cpp
 
 CMakeFiles/LuaScript.dir/src/LuaScript.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/LuaScript.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\LuaScript.cpp > CMakeFiles\LuaScript.dir\src\LuaScript.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\LuaScript.cpp > CMakeFiles\LuaScript.dir\src\LuaScript.cpp.i
 
 CMakeFiles/LuaScript.dir/src/LuaScript.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/LuaScript.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\LuaScript.cpp -o CMakeFiles\LuaScript.dir\src\LuaScript.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\LuaScript.cpp -o CMakeFiles\LuaScript.dir\src\LuaScript.cpp.s
 
 CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj: C:/LuaScript-master/src/NppExtensionAPI.cpp
+CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/NppExtensionAPI.cpp
 CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj -MF CMakeFiles\LuaScript.dir\src\NppExtensionAPI.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\NppExtensionAPI.cpp.obj -c C:\LuaScript-master\src\NppExtensionAPI.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj -MF CMakeFiles\LuaScript.dir\src\NppExtensionAPI.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\NppExtensionAPI.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppExtensionAPI.cpp
 
 CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\NppExtensionAPI.cpp > CMakeFiles\LuaScript.dir\src\NppExtensionAPI.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppExtensionAPI.cpp > CMakeFiles\LuaScript.dir\src\NppExtensionAPI.cpp.i
 
 CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\NppExtensionAPI.cpp -o CMakeFiles\LuaScript.dir\src\NppExtensionAPI.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppExtensionAPI.cpp -o CMakeFiles\LuaScript.dir\src\NppExtensionAPI.cpp.s
 
 CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj: C:/LuaScript-master/src/NppIFaceTable.cpp
+CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/NppIFaceTable.cpp
 CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj -MF CMakeFiles\LuaScript.dir\src\NppIFaceTable.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\NppIFaceTable.cpp.obj -c C:\LuaScript-master\src\NppIFaceTable.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.obj -MF CMakeFiles\LuaScript.dir\src\NppIFaceTable.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\NppIFaceTable.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppIFaceTable.cpp
 
 CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\NppIFaceTable.cpp > CMakeFiles\LuaScript.dir\src\NppIFaceTable.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppIFaceTable.cpp > CMakeFiles\LuaScript.dir\src\NppIFaceTable.cpp.i
 
 CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/NppIFaceTable.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\NppIFaceTable.cpp -o CMakeFiles\LuaScript.dir\src\NppIFaceTable.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppIFaceTable.cpp -o CMakeFiles\LuaScript.dir\src\NppIFaceTable.cpp.s
 
 CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj: C:/LuaScript-master/src/SciIFaceTable.cpp
+CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciIFaceTable.cpp
 CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciIFaceTable.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciIFaceTable.cpp.obj -c C:\LuaScript-master\src\SciIFaceTable.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciIFaceTable.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciIFaceTable.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciIFaceTable.cpp
 
 CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\SciIFaceTable.cpp > CMakeFiles\LuaScript.dir\src\SciIFaceTable.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciIFaceTable.cpp > CMakeFiles\LuaScript.dir\src\SciIFaceTable.cpp.i
 
 CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/SciIFaceTable.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\SciIFaceTable.cpp -o CMakeFiles\LuaScript.dir\src\SciIFaceTable.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciIFaceTable.cpp -o CMakeFiles\LuaScript.dir\src\SciIFaceTable.cpp.s
 
 CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj: C:/LuaScript-master/src/SciTE/GUIWin.cpp
+CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/GUIWin.cpp
 CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciTE\GUIWin.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciTE\GUIWin.cpp.obj -c C:\LuaScript-master\src\SciTE\GUIWin.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciTE\GUIWin.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciTE\GUIWin.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\GUIWin.cpp
 
 CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\SciTE\GUIWin.cpp > CMakeFiles\LuaScript.dir\src\SciTE\GUIWin.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\GUIWin.cpp > CMakeFiles\LuaScript.dir\src\SciTE\GUIWin.cpp.i
 
 CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\SciTE\GUIWin.cpp -o CMakeFiles\LuaScript.dir\src\SciTE\GUIWin.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\GUIWin.cpp -o CMakeFiles\LuaScript.dir\src\SciTE\GUIWin.cpp.s
 
 CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj: C:/LuaScript-master/src/SciTE/IFaceTable.cpp
+CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/IFaceTable.cpp
 CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciTE\IFaceTable.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciTE\IFaceTable.cpp.obj -c C:\LuaScript-master\src\SciTE\IFaceTable.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciTE\IFaceTable.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciTE\IFaceTable.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\IFaceTable.cpp
 
 CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\SciTE\IFaceTable.cpp > CMakeFiles\LuaScript.dir\src\SciTE\IFaceTable.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\IFaceTable.cpp > CMakeFiles\LuaScript.dir\src\SciTE\IFaceTable.cpp.i
 
 CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\SciTE\IFaceTable.cpp -o CMakeFiles\LuaScript.dir\src\SciTE\IFaceTable.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\IFaceTable.cpp -o CMakeFiles\LuaScript.dir\src\SciTE\IFaceTable.cpp.s
 
 CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj: C:/LuaScript-master/src/SciTE/LuaExtension.cpp
+CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/LuaExtension.cpp
 CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciTE\LuaExtension.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciTE\LuaExtension.cpp.obj -c C:\LuaScript-master\src\SciTE\LuaExtension.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciTE\LuaExtension.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciTE\LuaExtension.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\LuaExtension.cpp
 
 CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\SciTE\LuaExtension.cpp > CMakeFiles\LuaScript.dir\src\SciTE\LuaExtension.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\LuaExtension.cpp > CMakeFiles\LuaScript.dir\src\SciTE\LuaExtension.cpp.i
 
 CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\SciTE\LuaExtension.cpp -o CMakeFiles\LuaScript.dir\src\SciTE\LuaExtension.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\LuaExtension.cpp -o CMakeFiles\LuaScript.dir\src\SciTE\LuaExtension.cpp.s
 
 CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj: CMakeFiles/LuaScript.dir/flags.make
 CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj: CMakeFiles/LuaScript.dir/includes_CXX.rsp
-CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj: C:/LuaScript-master/src/SciTE/StyleWriter.cpp
+CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj: C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/StyleWriter.cpp
 CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj: CMakeFiles/LuaScript.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciTE\StyleWriter.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciTE\StyleWriter.cpp.obj -c C:\LuaScript-master\src\SciTE\StyleWriter.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj"
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj -MF CMakeFiles\LuaScript.dir\src\SciTE\StyleWriter.cpp.obj.d -o CMakeFiles\LuaScript.dir\src\SciTE\StyleWriter.cpp.obj -c C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\StyleWriter.cpp
 
 CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.i"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\LuaScript-master\src\SciTE\StyleWriter.cpp > CMakeFiles\LuaScript.dir\src\SciTE\StyleWriter.cpp.i
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\StyleWriter.cpp > CMakeFiles\LuaScript.dir\src\SciTE\StyleWriter.cpp.i
 
 CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.s"
-	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\LuaScript-master\src\SciTE\StyleWriter.cpp -o CMakeFiles\LuaScript.dir\src\SciTE\StyleWriter.cpp.s
+	C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\StyleWriter.cpp -o CMakeFiles\LuaScript.dir\src\SciTE\StyleWriter.cpp.s
 
 # Object files for target LuaScript
 LuaScript_OBJECTS = \
@@ -316,13 +316,12 @@ LuaScript.dll: CMakeFiles/LuaScript.dir/src/SciTE/IFaceTable.cpp.obj
 LuaScript.dll: CMakeFiles/LuaScript.dir/src/SciTE/LuaExtension.cpp.obj
 LuaScript.dll: CMakeFiles/LuaScript.dir/src/SciTE/StyleWriter.cpp.obj
 LuaScript.dll: CMakeFiles/LuaScript.dir/build.make
-LuaScript.dll: liblua_static.a
 LuaScript.dll: liblua_winfile.a
-LuaScript.dll: liblua_static.a
+LuaScript.dll: libLua.dll.a
 LuaScript.dll: CMakeFiles/LuaScript.dir/linkLibs.rsp
 LuaScript.dll: CMakeFiles/LuaScript.dir/objects1.rsp
 LuaScript.dll: CMakeFiles/LuaScript.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\LuaScript-master\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Linking CXX shared library LuaScript.dll"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Linking CXX shared library LuaScript.dll"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\LuaScript.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -334,6 +333,6 @@ CMakeFiles/LuaScript.dir/clean:
 .PHONY : CMakeFiles/LuaScript.dir/clean
 
 CMakeFiles/LuaScript.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\LuaScript-master C:\LuaScript-master C:\LuaScript-master\build C:\LuaScript-master\build C:\LuaScript-master\build\CMakeFiles\LuaScript.dir\DependInfo.cmake "--color=$(COLOR)" LuaScript
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\User\Documents\GitHub\LuaScript-0.2 C:\Users\User\Documents\GitHub\LuaScript-0.2 C:\Users\User\Documents\GitHub\LuaScript-0.2\build C:\Users\User\Documents\GitHub\LuaScript-0.2\build C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles\LuaScript.dir\DependInfo.cmake "--color=$(COLOR)" LuaScript
 .PHONY : CMakeFiles/LuaScript.dir/depend
 

@@ -1,5 +1,5 @@
-C:/LuaScript-master/build/CMakeFiles/lua_static.dir
-C:/LuaScript-master/build/CMakeFiles/lua_winfile.dir
-C:/LuaScript-master/build/CMakeFiles/LuaScript.dir
-C:/LuaScript-master/build/CMakeFiles/edit_cache.dir
-C:/LuaScript-master/build/CMakeFiles/rebuild_cache.dir
+C:/Users/User/Documents/GitHub/LuaScript-0.2/build/CMakeFiles/lua_dll.dir
+C:/Users/User/Documents/GitHub/LuaScript-0.2/build/CMakeFiles/lua_winfile.dir
+C:/Users/User/Documents/GitHub/LuaScript-0.2/build/CMakeFiles/LuaScript.dir
+C:/Users/User/Documents/GitHub/LuaScript-0.2/build/CMakeFiles/edit_cache.dir
+C:/Users/User/Documents/GitHub/LuaScript-0.2/build/CMakeFiles/rebuild_cache.dir

@@ -1,6 +1,6 @@
 CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj: \
- C:\LuaScript-master\src\Dialogs\StaticDialog.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\StaticDialog.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/stdio.h \
  C:/Users/User/Documents/MCF/ucrt64/include/corecrt_wstdio.h \
  C:/Users/User/Documents/MCF/ucrt64/include/corecrt.h \
@@ -296,8 +296,8 @@ CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/winsvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/mcx.h \
  C:/Users/User/Documents/MCF/ucrt64/include/imm.h \
- C:\LuaScript-master\src\Dialogs\StaticDialog.h \
- C:/LuaScript-master/src/Npp/Notepad_plus_msgs.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\StaticDialog.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Notepad_plus_msgs.h \
  C:/Users/User/Documents/MCF/ucrt64/include/tchar.h \
  C:/Users/User/Documents/MCF/ucrt64/include/wchar.h \
  C:/Users/User/Documents/MCF/ucrt64/include/corecrt_wconio.h \
@@ -310,4 +310,4 @@ CMakeFiles/LuaScript.dir/src/Dialogs/StaticDialog.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/sys/types.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw_stat64.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw_locale.h \
- C:\LuaScript-master\src\Dialogs\Window.h
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\Window.h

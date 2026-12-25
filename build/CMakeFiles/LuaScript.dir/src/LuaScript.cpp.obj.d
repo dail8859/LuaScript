@@ -1,6 +1,6 @@
 CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj: \
- C:\LuaScript-master\src\LuaScript.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\LuaScript.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/windows.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw_mac.h \
@@ -346,12 +346,12 @@ CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/uses_allocator_args.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/tuple \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/invoke.h \
- C:/LuaScript-master/src/Npp/PluginInterface.h \
- C:/LuaScript-master/src/Npp/Scintilla.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/PluginInterface.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Scintilla.h \
  C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdint.h \
  C:/Users/User/Documents/MCF/ucrt64/include/stdint.h \
- C:/LuaScript-master/src/Npp/Sci_Position.h \
- C:/LuaScript-master/src/Npp/Notepad_plus_msgs.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Sci_Position.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Notepad_plus_msgs.h \
  C:/Users/User/Documents/MCF/ucrt64/include/tchar.h \
  C:/Users/User/Documents/MCF/ucrt64/include/wchar.h \
  C:/Users/User/Documents/MCF/ucrt64/include/corecrt_wconio.h \
@@ -367,10 +367,10 @@ CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/sys/types.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw_stat64.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw_locale.h \
- C:/LuaScript-master/src/Dialogs/AboutDialog.h \
- C:/LuaScript-master/src/Dialogs/resource.h \
- C:/LuaScript-master/src/Dialogs/LuaConsole.h \
- C:/LuaScript-master/src/Dialogs/ConsoleDialog.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/AboutDialog.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/resource.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/LuaConsole.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/ConsoleDialog.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/string \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/stringfwd.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/char_traits.h \
@@ -393,19 +393,19 @@ CMakeFiles/LuaScript.dir/src/LuaScript.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/cerrno \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/charconv.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/basic_string.tcc \
- C:/LuaScript-master/src/Npp/Docking.h \
- C:/LuaScript-master/src/Npp/dockingResource.h \
- C:/LuaScript-master/src/Dialogs/StaticDialog.h \
- C:/LuaScript-master/src/Dialogs/Window.h \
- C:/LuaScript-master/src/Npp/Scintilla.h \
- C:/LuaScript-master/src/SciTE/GUI.h \
- C:/LuaScript-master/src/SciTE/LuaExtension.h \
- C:/LuaScript-master/src/NppExtensionAPI.h \
- C:/LuaScript-master/src/lua/src/lua.hpp \
- C:/LuaScript-master/src/lua/src/lua.h \
- C:/LuaScript-master/src/lua/src/luaconf.h \
- C:/LuaScript-master/src/lua/src/lualib.h \
- C:/LuaScript-master/src/lua/src/lauxlib.h \
- C:/LuaScript-master/src/SciTE/StyleWriter.h \
- C:\LuaScript-master\src\NppLuaScript.h \
- C:/LuaScript-master/src/Npp/SciLexer.h
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Docking.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/dockingResource.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/StaticDialog.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/Window.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Scintilla.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/GUI.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/LuaExtension.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/NppExtensionAPI.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/lua.hpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/lua.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/luaconf.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/lualib.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/lua/src/lauxlib.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/StyleWriter.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppLuaScript.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/SciLexer.h

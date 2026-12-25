@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "C:/LuaScript-master/src/luawinfile/winfile.c" "CMakeFiles/lua_winfile.dir/src/luawinfile/winfile.c.obj" "gcc" "CMakeFiles/lua_winfile.dir/src/luawinfile/winfile.c.obj.d"
+  "C:/Users/User/Documents/GitHub/LuaScript-0.2/src/luawinfile/winfile.c" "CMakeFiles/lua_winfile.dir/src/luawinfile/winfile.c.obj" "gcc" "CMakeFiles/lua_winfile.dir/src/luawinfile/winfile.c.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

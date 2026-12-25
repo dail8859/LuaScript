@@ -1,6 +1,6 @@
 CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj: \
- C:\LuaScript-master\src\SciTE\GUIWin.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\GUIWin.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/stdio.h \
  C:/Users/User/Documents/MCF/ucrt64/include/corecrt_wstdio.h \
  C:/Users/User/Documents/MCF/ucrt64/include/corecrt.h \
@@ -384,8 +384,8 @@ CMakeFiles/LuaScript.dir/src/SciTE/GUIWin.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/winsvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/mcx.h \
  C:/Users/User/Documents/MCF/ucrt64/include/imm.h \
- C:/LuaScript-master/src/Npp/Scintilla.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Scintilla.h \
  C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdint.h \
  C:/Users/User/Documents/MCF/ucrt64/include/stdint.h \
- C:/LuaScript-master/src/Npp/Sci_Position.h \
- C:\LuaScript-master\src\SciTE\GUI.h
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Sci_Position.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\SciTE\GUI.h

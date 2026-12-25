@@ -1,6 +1,6 @@
 CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj: \
- C:\LuaScript-master\src\NppExtensionAPI.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppExtensionAPI.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/memory \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/memoryfwd.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++config.h \
@@ -129,8 +129,8 @@ CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/backward/auto_ptr.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/pstl/glue_memory_defs.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/pstl/execution_defs.h \
- C:\LuaScript-master\src\NppExtensionAPI.h \
- C:/LuaScript-master/src/Dialogs/ConsoleDialog.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\NppExtensionAPI.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/ConsoleDialog.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/string \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/char_traits.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/localefwd.h \
@@ -169,7 +169,7 @@ CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/stl_vector.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/stl_bvector.h \
  C:/Users/User/Documents/MCF/ucrt64/include/c++/16.2.1/bits/vector.tcc \
- C:/LuaScript-master/src/Npp/Docking.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Docking.h \
  C:/Users/User/Documents/MCF/ucrt64/include/windows.h \
  C:/Users/User/Documents/MCF/ucrt64/include/sdkddkver.h \
  C:/Users/User/Documents/MCF/ucrt64/include/excpt.h \
@@ -431,13 +431,13 @@ CMakeFiles/LuaScript.dir/src/NppExtensionAPI.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/winsvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/mcx.h \
  C:/Users/User/Documents/MCF/ucrt64/include/imm.h \
- C:/LuaScript-master/src/Npp/dockingResource.h \
- C:/LuaScript-master/src/Dialogs/StaticDialog.h \
- C:/LuaScript-master/src/Npp/Notepad_plus_msgs.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/dockingResource.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/StaticDialog.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Notepad_plus_msgs.h \
  C:/Users/User/Documents/MCF/ucrt64/include/tchar.h \
- C:/LuaScript-master/src/Dialogs/Window.h \
- C:/LuaScript-master/src/Npp/Scintilla.h \
- C:/LuaScript-master/src/Npp/Sci_Position.h \
- C:/LuaScript-master/src/SciTE/GUI.h \
- C:/LuaScript-master/src/Npp/PluginInterface.h \
- C:/LuaScript-master/src/Npp/Scintilla.h
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Dialogs/Window.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Scintilla.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Sci_Position.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/SciTE/GUI.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/PluginInterface.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Npp/Scintilla.h

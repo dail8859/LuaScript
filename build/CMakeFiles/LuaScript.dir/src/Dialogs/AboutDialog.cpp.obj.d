@@ -1,6 +1,6 @@
 CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj: \
- C:\LuaScript-master\src\Dialogs\AboutDialog.cpp \
- C:/LuaScript-master/src/compat_msvc.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\AboutDialog.cpp \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/compat_msvc.h \
  C:/Users/User/Documents/MCF/ucrt64/include/windows.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw.h \
  C:/Users/User/Documents/MCF/ucrt64/include/_mingw_mac.h \
@@ -294,7 +294,7 @@ CMakeFiles/LuaScript.dir/src/Dialogs/AboutDialog.cpp.obj: \
  C:/Users/User/Documents/MCF/ucrt64/include/mcx.h \
  C:/Users/User/Documents/MCF/ucrt64/include/imm.h \
  C:/Users/User/Documents/MCF/ucrt64/include/shellapi.h \
- C:\LuaScript-master\src\Dialogs\AboutDialog.h \
- C:\LuaScript-master\src\Dialogs\resource.h \
- C:\LuaScript-master\src\Dialogs\Hyperlinks.h \
- C:/LuaScript-master/src/Version.h
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\AboutDialog.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\resource.h \
+ C:\Users\User\Documents\GitHub\LuaScript-0.2\src\Dialogs\Hyperlinks.h \
+ C:/Users/User/Documents/GitHub/LuaScript-0.2/src/Version.h

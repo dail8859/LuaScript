@@ -21,9 +21,19 @@ link_directories("${MCF_DIR}/lib")
 file(GLOB LUA_CORE_SOURCES CONFIGURE_DEPENDS "${SRC_DIR}/lua/src/*.c")
 list(FILTER LUA_CORE_SOURCES EXCLUDE REGEX "/(lua|luac)\\.c$")
 
-add_library(lua_static STATIC ${LUA_CORE_SOURCES})
-target_include_directories(lua_static PUBLIC "${SRC_DIR}/lua/src")
-target_compile_definitions(lua_static PRIVATE _CRT_SECURE_NO_WARNINGS)
+add_library(lua_dll SHARED ${LUA_CORE_SOURCES})
+target_include_directories(lua_dll PUBLIC "${SRC_DIR}/lua/src")
+target_compile_definitions(lua_dll PRIVATE
+    _CRT_SECURE_NO_WARNINGS
+    LUA_BUILD_AS_DLL       
+    LUA_CORE                
+    LUA_LIB                 
+)
+set_target_properties(lua_dll PROPERTIES
+    PREFIX ""
+    SUFFIX ".dll"
+    OUTPUT_NAME "Lua"
+)
 
 # =============================================================================
 # 2. winfile module (src/luawinfile/*.c)
@@ -32,7 +42,8 @@ file(GLOB WINFILE_SOURCES CONFIGURE_DEPENDS "${SRC_DIR}/luawinfile/*.c")
 
 add_library(lua_winfile STATIC ${WINFILE_SOURCES})
 target_include_directories(lua_winfile PUBLIC "${SRC_DIR}/luawinfile")
-target_link_libraries(lua_winfile PUBLIC lua_static)
+target_compile_definitions(lua_winfile PRIVATE _CRT_SECURE_NO_WARNINGS)
+target_link_libraries(lua_winfile PUBLIC lua_dll)
 
 # =============================================================================
 # 3. Плагин: все .cpp под src/, рекурсивно
@@ -69,7 +80,7 @@ target_link_libraries(LuaScript PRIVATE
     gdi32 
     comctl32 
     shell32
-    lua_static
+    lua_dll
     lua_winfile
 )
 

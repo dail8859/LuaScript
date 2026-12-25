@@ -56,10 +56,10 @@ RM = C:\Users\User\Documents\MCF\ucrt64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\LuaScript-master
+CMAKE_SOURCE_DIR = C:\Users\User\Documents\GitHub\LuaScript-0.2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\LuaScript-master\build
+CMAKE_BINARY_DIR = C:\Users\User\Documents\GitHub\LuaScript-0.2\build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -86,9 +86,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\LuaScript-master\build\CMakeFiles C:\LuaScript-master\build\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles C:\Users\User\Documents\GitHub\LuaScript-0.2\build\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\LuaScript-master\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -112,22 +112,22 @@ preinstall/fast:
 
 # clear depends
 depend:
-	$(CMAKE_COMMAND) -P C:\LuaScript-master\build\CMakeFiles\VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles\VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 1
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named lua_static
+# Target rules for targets named lua_dll
 
 # Build rule for target.
-lua_static: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 lua_static
-.PHONY : lua_static
+lua_dll: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 lua_dll
+.PHONY : lua_dll
 
 # fast build rule for target.
-lua_static/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/build
-.PHONY : lua_static/fast
+lua_dll/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/build
+.PHONY : lua_dll/fast
 
 #=============================================================================
 # Target rules for targets named lua_winfile
@@ -496,7 +496,7 @@ src/lua/src/lapi.obj: src/lua/src/lapi.c.obj
 
 # target to build an object file
 src/lua/src/lapi.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lapi.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lapi.c.obj
 .PHONY : src/lua/src/lapi.c.obj
 
 src/lua/src/lapi.i: src/lua/src/lapi.c.i
@@ -504,7 +504,7 @@ src/lua/src/lapi.i: src/lua/src/lapi.c.i
 
 # target to preprocess a source file
 src/lua/src/lapi.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lapi.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lapi.c.i
 .PHONY : src/lua/src/lapi.c.i
 
 src/lua/src/lapi.s: src/lua/src/lapi.c.s
@@ -512,7 +512,7 @@ src/lua/src/lapi.s: src/lua/src/lapi.c.s
 
 # target to generate assembly for a file
 src/lua/src/lapi.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lapi.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lapi.c.s
 .PHONY : src/lua/src/lapi.c.s
 
 src/lua/src/lauxlib.obj: src/lua/src/lauxlib.c.obj
@@ -520,7 +520,7 @@ src/lua/src/lauxlib.obj: src/lua/src/lauxlib.c.obj
 
 # target to build an object file
 src/lua/src/lauxlib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lauxlib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lauxlib.c.obj
 .PHONY : src/lua/src/lauxlib.c.obj
 
 src/lua/src/lauxlib.i: src/lua/src/lauxlib.c.i
@@ -528,7 +528,7 @@ src/lua/src/lauxlib.i: src/lua/src/lauxlib.c.i
 
 # target to preprocess a source file
 src/lua/src/lauxlib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lauxlib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lauxlib.c.i
 .PHONY : src/lua/src/lauxlib.c.i
 
 src/lua/src/lauxlib.s: src/lua/src/lauxlib.c.s
@@ -536,7 +536,7 @@ src/lua/src/lauxlib.s: src/lua/src/lauxlib.c.s
 
 # target to generate assembly for a file
 src/lua/src/lauxlib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lauxlib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lauxlib.c.s
 .PHONY : src/lua/src/lauxlib.c.s
 
 src/lua/src/lbaselib.obj: src/lua/src/lbaselib.c.obj
@@ -544,7 +544,7 @@ src/lua/src/lbaselib.obj: src/lua/src/lbaselib.c.obj
 
 # target to build an object file
 src/lua/src/lbaselib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lbaselib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lbaselib.c.obj
 .PHONY : src/lua/src/lbaselib.c.obj
 
 src/lua/src/lbaselib.i: src/lua/src/lbaselib.c.i
@@ -552,7 +552,7 @@ src/lua/src/lbaselib.i: src/lua/src/lbaselib.c.i
 
 # target to preprocess a source file
 src/lua/src/lbaselib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lbaselib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lbaselib.c.i
 .PHONY : src/lua/src/lbaselib.c.i
 
 src/lua/src/lbaselib.s: src/lua/src/lbaselib.c.s
@@ -560,7 +560,7 @@ src/lua/src/lbaselib.s: src/lua/src/lbaselib.c.s
 
 # target to generate assembly for a file
 src/lua/src/lbaselib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lbaselib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lbaselib.c.s
 .PHONY : src/lua/src/lbaselib.c.s
 
 src/lua/src/lbitlib.obj: src/lua/src/lbitlib.c.obj
@@ -568,7 +568,7 @@ src/lua/src/lbitlib.obj: src/lua/src/lbitlib.c.obj
 
 # target to build an object file
 src/lua/src/lbitlib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lbitlib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lbitlib.c.obj
 .PHONY : src/lua/src/lbitlib.c.obj
 
 src/lua/src/lbitlib.i: src/lua/src/lbitlib.c.i
@@ -576,7 +576,7 @@ src/lua/src/lbitlib.i: src/lua/src/lbitlib.c.i
 
 # target to preprocess a source file
 src/lua/src/lbitlib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lbitlib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lbitlib.c.i
 .PHONY : src/lua/src/lbitlib.c.i
 
 src/lua/src/lbitlib.s: src/lua/src/lbitlib.c.s
@@ -584,7 +584,7 @@ src/lua/src/lbitlib.s: src/lua/src/lbitlib.c.s
 
 # target to generate assembly for a file
 src/lua/src/lbitlib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lbitlib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lbitlib.c.s
 .PHONY : src/lua/src/lbitlib.c.s
 
 src/lua/src/lcode.obj: src/lua/src/lcode.c.obj
@@ -592,7 +592,7 @@ src/lua/src/lcode.obj: src/lua/src/lcode.c.obj
 
 # target to build an object file
 src/lua/src/lcode.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lcode.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lcode.c.obj
 .PHONY : src/lua/src/lcode.c.obj
 
 src/lua/src/lcode.i: src/lua/src/lcode.c.i
@@ -600,7 +600,7 @@ src/lua/src/lcode.i: src/lua/src/lcode.c.i
 
 # target to preprocess a source file
 src/lua/src/lcode.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lcode.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lcode.c.i
 .PHONY : src/lua/src/lcode.c.i
 
 src/lua/src/lcode.s: src/lua/src/lcode.c.s
@@ -608,7 +608,7 @@ src/lua/src/lcode.s: src/lua/src/lcode.c.s
 
 # target to generate assembly for a file
 src/lua/src/lcode.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lcode.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lcode.c.s
 .PHONY : src/lua/src/lcode.c.s
 
 src/lua/src/lcorolib.obj: src/lua/src/lcorolib.c.obj
@@ -616,7 +616,7 @@ src/lua/src/lcorolib.obj: src/lua/src/lcorolib.c.obj
 
 # target to build an object file
 src/lua/src/lcorolib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lcorolib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lcorolib.c.obj
 .PHONY : src/lua/src/lcorolib.c.obj
 
 src/lua/src/lcorolib.i: src/lua/src/lcorolib.c.i
@@ -624,7 +624,7 @@ src/lua/src/lcorolib.i: src/lua/src/lcorolib.c.i
 
 # target to preprocess a source file
 src/lua/src/lcorolib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lcorolib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lcorolib.c.i
 .PHONY : src/lua/src/lcorolib.c.i
 
 src/lua/src/lcorolib.s: src/lua/src/lcorolib.c.s
@@ -632,7 +632,7 @@ src/lua/src/lcorolib.s: src/lua/src/lcorolib.c.s
 
 # target to generate assembly for a file
 src/lua/src/lcorolib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lcorolib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lcorolib.c.s
 .PHONY : src/lua/src/lcorolib.c.s
 
 src/lua/src/lctype.obj: src/lua/src/lctype.c.obj
@@ -640,7 +640,7 @@ src/lua/src/lctype.obj: src/lua/src/lctype.c.obj
 
 # target to build an object file
 src/lua/src/lctype.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lctype.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lctype.c.obj
 .PHONY : src/lua/src/lctype.c.obj
 
 src/lua/src/lctype.i: src/lua/src/lctype.c.i
@@ -648,7 +648,7 @@ src/lua/src/lctype.i: src/lua/src/lctype.c.i
 
 # target to preprocess a source file
 src/lua/src/lctype.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lctype.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lctype.c.i
 .PHONY : src/lua/src/lctype.c.i
 
 src/lua/src/lctype.s: src/lua/src/lctype.c.s
@@ -656,7 +656,7 @@ src/lua/src/lctype.s: src/lua/src/lctype.c.s
 
 # target to generate assembly for a file
 src/lua/src/lctype.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lctype.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lctype.c.s
 .PHONY : src/lua/src/lctype.c.s
 
 src/lua/src/ldblib.obj: src/lua/src/ldblib.c.obj
@@ -664,7 +664,7 @@ src/lua/src/ldblib.obj: src/lua/src/ldblib.c.obj
 
 # target to build an object file
 src/lua/src/ldblib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldblib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldblib.c.obj
 .PHONY : src/lua/src/ldblib.c.obj
 
 src/lua/src/ldblib.i: src/lua/src/ldblib.c.i
@@ -672,7 +672,7 @@ src/lua/src/ldblib.i: src/lua/src/ldblib.c.i
 
 # target to preprocess a source file
 src/lua/src/ldblib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldblib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldblib.c.i
 .PHONY : src/lua/src/ldblib.c.i
 
 src/lua/src/ldblib.s: src/lua/src/ldblib.c.s
@@ -680,7 +680,7 @@ src/lua/src/ldblib.s: src/lua/src/ldblib.c.s
 
 # target to generate assembly for a file
 src/lua/src/ldblib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldblib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldblib.c.s
 .PHONY : src/lua/src/ldblib.c.s
 
 src/lua/src/ldebug.obj: src/lua/src/ldebug.c.obj
@@ -688,7 +688,7 @@ src/lua/src/ldebug.obj: src/lua/src/ldebug.c.obj
 
 # target to build an object file
 src/lua/src/ldebug.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldebug.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldebug.c.obj
 .PHONY : src/lua/src/ldebug.c.obj
 
 src/lua/src/ldebug.i: src/lua/src/ldebug.c.i
@@ -696,7 +696,7 @@ src/lua/src/ldebug.i: src/lua/src/ldebug.c.i
 
 # target to preprocess a source file
 src/lua/src/ldebug.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldebug.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldebug.c.i
 .PHONY : src/lua/src/ldebug.c.i
 
 src/lua/src/ldebug.s: src/lua/src/ldebug.c.s
@@ -704,7 +704,7 @@ src/lua/src/ldebug.s: src/lua/src/ldebug.c.s
 
 # target to generate assembly for a file
 src/lua/src/ldebug.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldebug.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldebug.c.s
 .PHONY : src/lua/src/ldebug.c.s
 
 src/lua/src/ldo.obj: src/lua/src/ldo.c.obj
@@ -712,7 +712,7 @@ src/lua/src/ldo.obj: src/lua/src/ldo.c.obj
 
 # target to build an object file
 src/lua/src/ldo.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldo.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldo.c.obj
 .PHONY : src/lua/src/ldo.c.obj
 
 src/lua/src/ldo.i: src/lua/src/ldo.c.i
@@ -720,7 +720,7 @@ src/lua/src/ldo.i: src/lua/src/ldo.c.i
 
 # target to preprocess a source file
 src/lua/src/ldo.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldo.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldo.c.i
 .PHONY : src/lua/src/ldo.c.i
 
 src/lua/src/ldo.s: src/lua/src/ldo.c.s
@@ -728,7 +728,7 @@ src/lua/src/ldo.s: src/lua/src/ldo.c.s
 
 # target to generate assembly for a file
 src/lua/src/ldo.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldo.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldo.c.s
 .PHONY : src/lua/src/ldo.c.s
 
 src/lua/src/ldump.obj: src/lua/src/ldump.c.obj
@@ -736,7 +736,7 @@ src/lua/src/ldump.obj: src/lua/src/ldump.c.obj
 
 # target to build an object file
 src/lua/src/ldump.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldump.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldump.c.obj
 .PHONY : src/lua/src/ldump.c.obj
 
 src/lua/src/ldump.i: src/lua/src/ldump.c.i
@@ -744,7 +744,7 @@ src/lua/src/ldump.i: src/lua/src/ldump.c.i
 
 # target to preprocess a source file
 src/lua/src/ldump.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldump.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldump.c.i
 .PHONY : src/lua/src/ldump.c.i
 
 src/lua/src/ldump.s: src/lua/src/ldump.c.s
@@ -752,7 +752,7 @@ src/lua/src/ldump.s: src/lua/src/ldump.c.s
 
 # target to generate assembly for a file
 src/lua/src/ldump.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ldump.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ldump.c.s
 .PHONY : src/lua/src/ldump.c.s
 
 src/lua/src/lfunc.obj: src/lua/src/lfunc.c.obj
@@ -760,7 +760,7 @@ src/lua/src/lfunc.obj: src/lua/src/lfunc.c.obj
 
 # target to build an object file
 src/lua/src/lfunc.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lfunc.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lfunc.c.obj
 .PHONY : src/lua/src/lfunc.c.obj
 
 src/lua/src/lfunc.i: src/lua/src/lfunc.c.i
@@ -768,7 +768,7 @@ src/lua/src/lfunc.i: src/lua/src/lfunc.c.i
 
 # target to preprocess a source file
 src/lua/src/lfunc.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lfunc.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lfunc.c.i
 .PHONY : src/lua/src/lfunc.c.i
 
 src/lua/src/lfunc.s: src/lua/src/lfunc.c.s
@@ -776,7 +776,7 @@ src/lua/src/lfunc.s: src/lua/src/lfunc.c.s
 
 # target to generate assembly for a file
 src/lua/src/lfunc.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lfunc.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lfunc.c.s
 .PHONY : src/lua/src/lfunc.c.s
 
 src/lua/src/lgc.obj: src/lua/src/lgc.c.obj
@@ -784,7 +784,7 @@ src/lua/src/lgc.obj: src/lua/src/lgc.c.obj
 
 # target to build an object file
 src/lua/src/lgc.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lgc.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lgc.c.obj
 .PHONY : src/lua/src/lgc.c.obj
 
 src/lua/src/lgc.i: src/lua/src/lgc.c.i
@@ -792,7 +792,7 @@ src/lua/src/lgc.i: src/lua/src/lgc.c.i
 
 # target to preprocess a source file
 src/lua/src/lgc.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lgc.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lgc.c.i
 .PHONY : src/lua/src/lgc.c.i
 
 src/lua/src/lgc.s: src/lua/src/lgc.c.s
@@ -800,7 +800,7 @@ src/lua/src/lgc.s: src/lua/src/lgc.c.s
 
 # target to generate assembly for a file
 src/lua/src/lgc.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lgc.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lgc.c.s
 .PHONY : src/lua/src/lgc.c.s
 
 src/lua/src/linit.obj: src/lua/src/linit.c.obj
@@ -808,7 +808,7 @@ src/lua/src/linit.obj: src/lua/src/linit.c.obj
 
 # target to build an object file
 src/lua/src/linit.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/linit.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/linit.c.obj
 .PHONY : src/lua/src/linit.c.obj
 
 src/lua/src/linit.i: src/lua/src/linit.c.i
@@ -816,7 +816,7 @@ src/lua/src/linit.i: src/lua/src/linit.c.i
 
 # target to preprocess a source file
 src/lua/src/linit.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/linit.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/linit.c.i
 .PHONY : src/lua/src/linit.c.i
 
 src/lua/src/linit.s: src/lua/src/linit.c.s
@@ -824,7 +824,7 @@ src/lua/src/linit.s: src/lua/src/linit.c.s
 
 # target to generate assembly for a file
 src/lua/src/linit.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/linit.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/linit.c.s
 .PHONY : src/lua/src/linit.c.s
 
 src/lua/src/liolib.obj: src/lua/src/liolib.c.obj
@@ -832,7 +832,7 @@ src/lua/src/liolib.obj: src/lua/src/liolib.c.obj
 
 # target to build an object file
 src/lua/src/liolib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/liolib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/liolib.c.obj
 .PHONY : src/lua/src/liolib.c.obj
 
 src/lua/src/liolib.i: src/lua/src/liolib.c.i
@@ -840,7 +840,7 @@ src/lua/src/liolib.i: src/lua/src/liolib.c.i
 
 # target to preprocess a source file
 src/lua/src/liolib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/liolib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/liolib.c.i
 .PHONY : src/lua/src/liolib.c.i
 
 src/lua/src/liolib.s: src/lua/src/liolib.c.s
@@ -848,7 +848,7 @@ src/lua/src/liolib.s: src/lua/src/liolib.c.s
 
 # target to generate assembly for a file
 src/lua/src/liolib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/liolib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/liolib.c.s
 .PHONY : src/lua/src/liolib.c.s
 
 src/lua/src/llex.obj: src/lua/src/llex.c.obj
@@ -856,7 +856,7 @@ src/lua/src/llex.obj: src/lua/src/llex.c.obj
 
 # target to build an object file
 src/lua/src/llex.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/llex.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/llex.c.obj
 .PHONY : src/lua/src/llex.c.obj
 
 src/lua/src/llex.i: src/lua/src/llex.c.i
@@ -864,7 +864,7 @@ src/lua/src/llex.i: src/lua/src/llex.c.i
 
 # target to preprocess a source file
 src/lua/src/llex.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/llex.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/llex.c.i
 .PHONY : src/lua/src/llex.c.i
 
 src/lua/src/llex.s: src/lua/src/llex.c.s
@@ -872,7 +872,7 @@ src/lua/src/llex.s: src/lua/src/llex.c.s
 
 # target to generate assembly for a file
 src/lua/src/llex.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/llex.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/llex.c.s
 .PHONY : src/lua/src/llex.c.s
 
 src/lua/src/lmathlib.obj: src/lua/src/lmathlib.c.obj
@@ -880,7 +880,7 @@ src/lua/src/lmathlib.obj: src/lua/src/lmathlib.c.obj
 
 # target to build an object file
 src/lua/src/lmathlib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lmathlib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lmathlib.c.obj
 .PHONY : src/lua/src/lmathlib.c.obj
 
 src/lua/src/lmathlib.i: src/lua/src/lmathlib.c.i
@@ -888,7 +888,7 @@ src/lua/src/lmathlib.i: src/lua/src/lmathlib.c.i
 
 # target to preprocess a source file
 src/lua/src/lmathlib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lmathlib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lmathlib.c.i
 .PHONY : src/lua/src/lmathlib.c.i
 
 src/lua/src/lmathlib.s: src/lua/src/lmathlib.c.s
@@ -896,7 +896,7 @@ src/lua/src/lmathlib.s: src/lua/src/lmathlib.c.s
 
 # target to generate assembly for a file
 src/lua/src/lmathlib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lmathlib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lmathlib.c.s
 .PHONY : src/lua/src/lmathlib.c.s
 
 src/lua/src/lmem.obj: src/lua/src/lmem.c.obj
@@ -904,7 +904,7 @@ src/lua/src/lmem.obj: src/lua/src/lmem.c.obj
 
 # target to build an object file
 src/lua/src/lmem.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lmem.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lmem.c.obj
 .PHONY : src/lua/src/lmem.c.obj
 
 src/lua/src/lmem.i: src/lua/src/lmem.c.i
@@ -912,7 +912,7 @@ src/lua/src/lmem.i: src/lua/src/lmem.c.i
 
 # target to preprocess a source file
 src/lua/src/lmem.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lmem.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lmem.c.i
 .PHONY : src/lua/src/lmem.c.i
 
 src/lua/src/lmem.s: src/lua/src/lmem.c.s
@@ -920,7 +920,7 @@ src/lua/src/lmem.s: src/lua/src/lmem.c.s
 
 # target to generate assembly for a file
 src/lua/src/lmem.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lmem.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lmem.c.s
 .PHONY : src/lua/src/lmem.c.s
 
 src/lua/src/loadlib.obj: src/lua/src/loadlib.c.obj
@@ -928,7 +928,7 @@ src/lua/src/loadlib.obj: src/lua/src/loadlib.c.obj
 
 # target to build an object file
 src/lua/src/loadlib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/loadlib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/loadlib.c.obj
 .PHONY : src/lua/src/loadlib.c.obj
 
 src/lua/src/loadlib.i: src/lua/src/loadlib.c.i
@@ -936,7 +936,7 @@ src/lua/src/loadlib.i: src/lua/src/loadlib.c.i
 
 # target to preprocess a source file
 src/lua/src/loadlib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/loadlib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/loadlib.c.i
 .PHONY : src/lua/src/loadlib.c.i
 
 src/lua/src/loadlib.s: src/lua/src/loadlib.c.s
@@ -944,7 +944,7 @@ src/lua/src/loadlib.s: src/lua/src/loadlib.c.s
 
 # target to generate assembly for a file
 src/lua/src/loadlib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/loadlib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/loadlib.c.s
 .PHONY : src/lua/src/loadlib.c.s
 
 src/lua/src/lobject.obj: src/lua/src/lobject.c.obj
@@ -952,7 +952,7 @@ src/lua/src/lobject.obj: src/lua/src/lobject.c.obj
 
 # target to build an object file
 src/lua/src/lobject.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lobject.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lobject.c.obj
 .PHONY : src/lua/src/lobject.c.obj
 
 src/lua/src/lobject.i: src/lua/src/lobject.c.i
@@ -960,7 +960,7 @@ src/lua/src/lobject.i: src/lua/src/lobject.c.i
 
 # target to preprocess a source file
 src/lua/src/lobject.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lobject.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lobject.c.i
 .PHONY : src/lua/src/lobject.c.i
 
 src/lua/src/lobject.s: src/lua/src/lobject.c.s
@@ -968,7 +968,7 @@ src/lua/src/lobject.s: src/lua/src/lobject.c.s
 
 # target to generate assembly for a file
 src/lua/src/lobject.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lobject.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lobject.c.s
 .PHONY : src/lua/src/lobject.c.s
 
 src/lua/src/lopcodes.obj: src/lua/src/lopcodes.c.obj
@@ -976,7 +976,7 @@ src/lua/src/lopcodes.obj: src/lua/src/lopcodes.c.obj
 
 # target to build an object file
 src/lua/src/lopcodes.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lopcodes.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lopcodes.c.obj
 .PHONY : src/lua/src/lopcodes.c.obj
 
 src/lua/src/lopcodes.i: src/lua/src/lopcodes.c.i
@@ -984,7 +984,7 @@ src/lua/src/lopcodes.i: src/lua/src/lopcodes.c.i
 
 # target to preprocess a source file
 src/lua/src/lopcodes.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lopcodes.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lopcodes.c.i
 .PHONY : src/lua/src/lopcodes.c.i
 
 src/lua/src/lopcodes.s: src/lua/src/lopcodes.c.s
@@ -992,7 +992,7 @@ src/lua/src/lopcodes.s: src/lua/src/lopcodes.c.s
 
 # target to generate assembly for a file
 src/lua/src/lopcodes.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lopcodes.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lopcodes.c.s
 .PHONY : src/lua/src/lopcodes.c.s
 
 src/lua/src/loslib.obj: src/lua/src/loslib.c.obj
@@ -1000,7 +1000,7 @@ src/lua/src/loslib.obj: src/lua/src/loslib.c.obj
 
 # target to build an object file
 src/lua/src/loslib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/loslib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/loslib.c.obj
 .PHONY : src/lua/src/loslib.c.obj
 
 src/lua/src/loslib.i: src/lua/src/loslib.c.i
@@ -1008,7 +1008,7 @@ src/lua/src/loslib.i: src/lua/src/loslib.c.i
 
 # target to preprocess a source file
 src/lua/src/loslib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/loslib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/loslib.c.i
 .PHONY : src/lua/src/loslib.c.i
 
 src/lua/src/loslib.s: src/lua/src/loslib.c.s
@@ -1016,7 +1016,7 @@ src/lua/src/loslib.s: src/lua/src/loslib.c.s
 
 # target to generate assembly for a file
 src/lua/src/loslib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/loslib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/loslib.c.s
 .PHONY : src/lua/src/loslib.c.s
 
 src/lua/src/lparser.obj: src/lua/src/lparser.c.obj
@@ -1024,7 +1024,7 @@ src/lua/src/lparser.obj: src/lua/src/lparser.c.obj
 
 # target to build an object file
 src/lua/src/lparser.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lparser.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lparser.c.obj
 .PHONY : src/lua/src/lparser.c.obj
 
 src/lua/src/lparser.i: src/lua/src/lparser.c.i
@@ -1032,7 +1032,7 @@ src/lua/src/lparser.i: src/lua/src/lparser.c.i
 
 # target to preprocess a source file
 src/lua/src/lparser.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lparser.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lparser.c.i
 .PHONY : src/lua/src/lparser.c.i
 
 src/lua/src/lparser.s: src/lua/src/lparser.c.s
@@ -1040,7 +1040,7 @@ src/lua/src/lparser.s: src/lua/src/lparser.c.s
 
 # target to generate assembly for a file
 src/lua/src/lparser.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lparser.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lparser.c.s
 .PHONY : src/lua/src/lparser.c.s
 
 src/lua/src/lstate.obj: src/lua/src/lstate.c.obj
@@ -1048,7 +1048,7 @@ src/lua/src/lstate.obj: src/lua/src/lstate.c.obj
 
 # target to build an object file
 src/lua/src/lstate.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lstate.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lstate.c.obj
 .PHONY : src/lua/src/lstate.c.obj
 
 src/lua/src/lstate.i: src/lua/src/lstate.c.i
@@ -1056,7 +1056,7 @@ src/lua/src/lstate.i: src/lua/src/lstate.c.i
 
 # target to preprocess a source file
 src/lua/src/lstate.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lstate.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lstate.c.i
 .PHONY : src/lua/src/lstate.c.i
 
 src/lua/src/lstate.s: src/lua/src/lstate.c.s
@@ -1064,7 +1064,7 @@ src/lua/src/lstate.s: src/lua/src/lstate.c.s
 
 # target to generate assembly for a file
 src/lua/src/lstate.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lstate.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lstate.c.s
 .PHONY : src/lua/src/lstate.c.s
 
 src/lua/src/lstring.obj: src/lua/src/lstring.c.obj
@@ -1072,7 +1072,7 @@ src/lua/src/lstring.obj: src/lua/src/lstring.c.obj
 
 # target to build an object file
 src/lua/src/lstring.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lstring.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lstring.c.obj
 .PHONY : src/lua/src/lstring.c.obj
 
 src/lua/src/lstring.i: src/lua/src/lstring.c.i
@@ -1080,7 +1080,7 @@ src/lua/src/lstring.i: src/lua/src/lstring.c.i
 
 # target to preprocess a source file
 src/lua/src/lstring.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lstring.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lstring.c.i
 .PHONY : src/lua/src/lstring.c.i
 
 src/lua/src/lstring.s: src/lua/src/lstring.c.s
@@ -1088,7 +1088,7 @@ src/lua/src/lstring.s: src/lua/src/lstring.c.s
 
 # target to generate assembly for a file
 src/lua/src/lstring.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lstring.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lstring.c.s
 .PHONY : src/lua/src/lstring.c.s
 
 src/lua/src/lstrlib.obj: src/lua/src/lstrlib.c.obj
@@ -1096,7 +1096,7 @@ src/lua/src/lstrlib.obj: src/lua/src/lstrlib.c.obj
 
 # target to build an object file
 src/lua/src/lstrlib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lstrlib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lstrlib.c.obj
 .PHONY : src/lua/src/lstrlib.c.obj
 
 src/lua/src/lstrlib.i: src/lua/src/lstrlib.c.i
@@ -1104,7 +1104,7 @@ src/lua/src/lstrlib.i: src/lua/src/lstrlib.c.i
 
 # target to preprocess a source file
 src/lua/src/lstrlib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lstrlib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lstrlib.c.i
 .PHONY : src/lua/src/lstrlib.c.i
 
 src/lua/src/lstrlib.s: src/lua/src/lstrlib.c.s
@@ -1112,7 +1112,7 @@ src/lua/src/lstrlib.s: src/lua/src/lstrlib.c.s
 
 # target to generate assembly for a file
 src/lua/src/lstrlib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lstrlib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lstrlib.c.s
 .PHONY : src/lua/src/lstrlib.c.s
 
 src/lua/src/ltable.obj: src/lua/src/ltable.c.obj
@@ -1120,7 +1120,7 @@ src/lua/src/ltable.obj: src/lua/src/ltable.c.obj
 
 # target to build an object file
 src/lua/src/ltable.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ltable.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ltable.c.obj
 .PHONY : src/lua/src/ltable.c.obj
 
 src/lua/src/ltable.i: src/lua/src/ltable.c.i
@@ -1128,7 +1128,7 @@ src/lua/src/ltable.i: src/lua/src/ltable.c.i
 
 # target to preprocess a source file
 src/lua/src/ltable.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ltable.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ltable.c.i
 .PHONY : src/lua/src/ltable.c.i
 
 src/lua/src/ltable.s: src/lua/src/ltable.c.s
@@ -1136,7 +1136,7 @@ src/lua/src/ltable.s: src/lua/src/ltable.c.s
 
 # target to generate assembly for a file
 src/lua/src/ltable.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ltable.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ltable.c.s
 .PHONY : src/lua/src/ltable.c.s
 
 src/lua/src/ltablib.obj: src/lua/src/ltablib.c.obj
@@ -1144,7 +1144,7 @@ src/lua/src/ltablib.obj: src/lua/src/ltablib.c.obj
 
 # target to build an object file
 src/lua/src/ltablib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ltablib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ltablib.c.obj
 .PHONY : src/lua/src/ltablib.c.obj
 
 src/lua/src/ltablib.i: src/lua/src/ltablib.c.i
@@ -1152,7 +1152,7 @@ src/lua/src/ltablib.i: src/lua/src/ltablib.c.i
 
 # target to preprocess a source file
 src/lua/src/ltablib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ltablib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ltablib.c.i
 .PHONY : src/lua/src/ltablib.c.i
 
 src/lua/src/ltablib.s: src/lua/src/ltablib.c.s
@@ -1160,7 +1160,7 @@ src/lua/src/ltablib.s: src/lua/src/ltablib.c.s
 
 # target to generate assembly for a file
 src/lua/src/ltablib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ltablib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ltablib.c.s
 .PHONY : src/lua/src/ltablib.c.s
 
 src/lua/src/ltm.obj: src/lua/src/ltm.c.obj
@@ -1168,7 +1168,7 @@ src/lua/src/ltm.obj: src/lua/src/ltm.c.obj
 
 # target to build an object file
 src/lua/src/ltm.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ltm.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ltm.c.obj
 .PHONY : src/lua/src/ltm.c.obj
 
 src/lua/src/ltm.i: src/lua/src/ltm.c.i
@@ -1176,7 +1176,7 @@ src/lua/src/ltm.i: src/lua/src/ltm.c.i
 
 # target to preprocess a source file
 src/lua/src/ltm.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ltm.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ltm.c.i
 .PHONY : src/lua/src/ltm.c.i
 
 src/lua/src/ltm.s: src/lua/src/ltm.c.s
@@ -1184,7 +1184,7 @@ src/lua/src/ltm.s: src/lua/src/ltm.c.s
 
 # target to generate assembly for a file
 src/lua/src/ltm.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/ltm.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/ltm.c.s
 .PHONY : src/lua/src/ltm.c.s
 
 src/lua/src/lundump.obj: src/lua/src/lundump.c.obj
@@ -1192,7 +1192,7 @@ src/lua/src/lundump.obj: src/lua/src/lundump.c.obj
 
 # target to build an object file
 src/lua/src/lundump.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lundump.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lundump.c.obj
 .PHONY : src/lua/src/lundump.c.obj
 
 src/lua/src/lundump.i: src/lua/src/lundump.c.i
@@ -1200,7 +1200,7 @@ src/lua/src/lundump.i: src/lua/src/lundump.c.i
 
 # target to preprocess a source file
 src/lua/src/lundump.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lundump.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lundump.c.i
 .PHONY : src/lua/src/lundump.c.i
 
 src/lua/src/lundump.s: src/lua/src/lundump.c.s
@@ -1208,7 +1208,7 @@ src/lua/src/lundump.s: src/lua/src/lundump.c.s
 
 # target to generate assembly for a file
 src/lua/src/lundump.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lundump.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lundump.c.s
 .PHONY : src/lua/src/lundump.c.s
 
 src/lua/src/lutf8lib.obj: src/lua/src/lutf8lib.c.obj
@@ -1216,7 +1216,7 @@ src/lua/src/lutf8lib.obj: src/lua/src/lutf8lib.c.obj
 
 # target to build an object file
 src/lua/src/lutf8lib.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lutf8lib.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lutf8lib.c.obj
 .PHONY : src/lua/src/lutf8lib.c.obj
 
 src/lua/src/lutf8lib.i: src/lua/src/lutf8lib.c.i
@@ -1224,7 +1224,7 @@ src/lua/src/lutf8lib.i: src/lua/src/lutf8lib.c.i
 
 # target to preprocess a source file
 src/lua/src/lutf8lib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lutf8lib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lutf8lib.c.i
 .PHONY : src/lua/src/lutf8lib.c.i
 
 src/lua/src/lutf8lib.s: src/lua/src/lutf8lib.c.s
@@ -1232,7 +1232,7 @@ src/lua/src/lutf8lib.s: src/lua/src/lutf8lib.c.s
 
 # target to generate assembly for a file
 src/lua/src/lutf8lib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lutf8lib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lutf8lib.c.s
 .PHONY : src/lua/src/lutf8lib.c.s
 
 src/lua/src/lvm.obj: src/lua/src/lvm.c.obj
@@ -1240,7 +1240,7 @@ src/lua/src/lvm.obj: src/lua/src/lvm.c.obj
 
 # target to build an object file
 src/lua/src/lvm.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lvm.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lvm.c.obj
 .PHONY : src/lua/src/lvm.c.obj
 
 src/lua/src/lvm.i: src/lua/src/lvm.c.i
@@ -1248,7 +1248,7 @@ src/lua/src/lvm.i: src/lua/src/lvm.c.i
 
 # target to preprocess a source file
 src/lua/src/lvm.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lvm.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lvm.c.i
 .PHONY : src/lua/src/lvm.c.i
 
 src/lua/src/lvm.s: src/lua/src/lvm.c.s
@@ -1256,7 +1256,7 @@ src/lua/src/lvm.s: src/lua/src/lvm.c.s
 
 # target to generate assembly for a file
 src/lua/src/lvm.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lvm.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lvm.c.s
 .PHONY : src/lua/src/lvm.c.s
 
 src/lua/src/lzio.obj: src/lua/src/lzio.c.obj
@@ -1264,7 +1264,7 @@ src/lua/src/lzio.obj: src/lua/src/lzio.c.obj
 
 # target to build an object file
 src/lua/src/lzio.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lzio.c.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lzio.c.obj
 .PHONY : src/lua/src/lzio.c.obj
 
 src/lua/src/lzio.i: src/lua/src/lzio.c.i
@@ -1272,7 +1272,7 @@ src/lua/src/lzio.i: src/lua/src/lzio.c.i
 
 # target to preprocess a source file
 src/lua/src/lzio.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lzio.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lzio.c.i
 .PHONY : src/lua/src/lzio.c.i
 
 src/lua/src/lzio.s: src/lua/src/lzio.c.s
@@ -1280,7 +1280,7 @@ src/lua/src/lzio.s: src/lua/src/lzio.c.s
 
 # target to generate assembly for a file
 src/lua/src/lzio.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_static.dir\build.make CMakeFiles/lua_static.dir/src/lua/src/lzio.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\lua_dll.dir\build.make CMakeFiles/lua_dll.dir/src/lua/src/lzio.c.s
 .PHONY : src/lua/src/lzio.c.s
 
 src/luawinfile/winfile.obj: src/luawinfile/winfile.c.obj
@@ -1316,7 +1316,7 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... LuaScript
-	@echo ... lua_static
+	@echo ... lua_dll
 	@echo ... lua_winfile
 	@echo ... src/Dialogs/AboutDialog.obj
 	@echo ... src/Dialogs/AboutDialog.i
@@ -1473,7 +1473,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	$(CMAKE_COMMAND) -P C:\LuaScript-master\build\CMakeFiles\VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P C:\Users\User\Documents\GitHub\LuaScript-0.2\build\CMakeFiles\VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 0
 .PHONY : cmake_check_build_system
 
