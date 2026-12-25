@@ -21,6 +21,8 @@
 #include "resource.h"
 #include "LuaConsole.h"
 
+#include <algorithm> //GCC Compiling
+
 #include <Commctrl.h>
 
 #pragma comment(lib, "comctl32.lib") 
@@ -108,7 +110,7 @@ INT_PTR CALLBACK ConsoleDialog::run_dlgProc(UINT message, WPARAM wParam, LPARAM 
 			return FALSE;
 		case WM_SIZE: {
 			RECT rect = { 0, 0, LOWORD(lParam), HIWORD(lParam) };
-			int h = static_cast<int>(min(m_sciInput.Call(SCI_GETLINECOUNT), 8) * m_sciInput.Call(SCI_TEXTHEIGHT, 1));
+			int h = std::min<uint>(m_sciInput.Call(SCI_GETLINECOUNT), 8) * m_sciInput.Call(SCI_TEXTHEIGHT, 1);
 			MoveWindow((HWND)m_sciOutput.GetID(), 0, 0, rect.right, rect.bottom - h - 14, TRUE);
 			MoveWindow((HWND)m_sciInput.GetID(), 0, rect.bottom - h - 14, rect.right - 50, h + 9, TRUE);
 			m_sciOutput.Call(SCI_DOCUMENTEND);
@@ -169,7 +171,7 @@ INT_PTR CALLBACK ConsoleDialog::run_dlgProc(UINT message, WPARAM wParam, LPARAM 
 							if (scn->linesAdded != 0) {
 								RECT rect;
 								GetClientRect(_hSelf, &rect);
-								int h = static_cast<int>(min(m_sciInput.Call(SCI_GETLINECOUNT), 8) * m_sciInput.Call(SCI_TEXTHEIGHT, 1));
+								int h = std::min<uint>(m_sciInput.Call(SCI_GETLINECOUNT), 8) * m_sciInput.Call(SCI_TEXTHEIGHT, 1);
 								MoveWindow((HWND)m_sciOutput.GetID(), 0, 0, rect.right, rect.bottom - h - 14, TRUE);
 								MoveWindow((HWND)m_sciInput.GetID(), 0, rect.bottom - h - 14, rect.right - 50, h + 9, TRUE);
 								m_sciOutput.Call(SCI_DOCUMENTEND);

@@ -18,7 +18,6 @@
 
 #include <Windows.h>
 #include <Shellapi.h>
-#include <shlwapi.h>
 #include <vector>
 
 #include "PluginInterface.h"
@@ -198,7 +197,6 @@ BOOL APIENTRY DllMain(HANDLE hModule, DWORD  reasonForCall, LPVOID lpReserved) {
 			_hModule = hModule;
 			break;
 		case DLL_PROCESS_DETACH:
-			if (tbiConsoleButton.hToolbarBmp) ::DeleteObject(tbiConsoleButton.hToolbarBmp);
 			break;
 		case DLL_THREAD_ATTACH:
 			break;
@@ -541,10 +539,10 @@ void showConsole() {
 void editStartupScript() {
 	const wchar_t *buff = getStartupScriptFilePath();
 
-	if (PathFileExists(buff) == 0) {
+	HANDLE h = CreateFileW(buff, GENERIC_WRITE, 0, NULL, CREATE_NEW, FILE_ATTRIBUTE_NORMAL, NULL);
+	if (h != INVALID_HANDLE_VALUE) {
 		const char *s = "-- Startup script\r\n-- Changes will take effect once Notepad++ is restarted\r\n\r\n";
 		DWORD dwBytesWritten;
-		HANDLE h = CreateFile(buff, GENERIC_WRITE, 0, NULL, CREATE_NEW, FILE_ATTRIBUTE_NORMAL, NULL);
 		WriteFile(h, s, static_cast<DWORD>(strlen(s)), &dwBytesWritten, NULL);
 		CloseHandle(h);
 	}

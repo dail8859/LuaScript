@@ -69,7 +69,7 @@ struct Sorter {
 	inline bool operator()(const std::string& a, const std::string& b) {
 		auto lenA = a.length();
 		auto lenB = b.length();
-		auto len = min(lenA, lenB);
+		auto len = std::min(lenA, lenB);
 		int cmp;
 		if (ignoreCase)
 			cmp = CompareNCaseInsensitive(a.c_str(), b.c_str(), len);
@@ -81,7 +81,7 @@ struct Sorter {
 	}
 };
 
-static std::vector<std::string> &sortCaseInsensitive(std::vector<std::string> &strings) {
+static std::vector<std::string> sortCaseInsensitive(std::vector<std::string> strings) {
 	std::sort(strings.begin(), strings.end(), Sorter(true));
 	return strings;
 }

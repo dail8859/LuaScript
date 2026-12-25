@@ -1,0 +1,2 @@
+C:\Users\User\Documents\MCF\ucrt64\bin\ar.exe qc liblua_winfile.a CMakeFiles/lua_winfile.dir/src/luawinfile/winfile.c.obj
+C:\Users\User\Documents\MCF\ucrt64\bin\ranlib.exe liblua_winfile.a

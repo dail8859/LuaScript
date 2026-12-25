@@ -1,0 +1,36 @@
+CMakeFiles/lua_static.dir/src/lua/src/lbaselib.c.obj: \
+ C:\LuaScript-master\src\lua\src\lbaselib.c \
+ C:\LuaScript-master\src\lua\src\lprefix.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/ctype.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt_wctype.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_mac.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_secapi.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/vadefs.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/stdio.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt_wstdio.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt_stdio_config.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_off_t.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/stdlib.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt_malloc.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt_wstdlib.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/syslimits.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/limits.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/crtdefs.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/malloc.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mm_malloc.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/errno.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/string.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt_memory.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt_wstring.h \
+ C:\LuaScript-master\src\lua\src\lua.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/stdarg.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_stdarg.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stddef.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/stddef.h \
+ C:\LuaScript-master\src\lua\src\luaconf.h \
+ C:\LuaScript-master\src\lua\src\lauxlib.h \
+ C:\LuaScript-master\src\lua\src\lualib.h

@@ -1,0 +1,3 @@
+C:\Users\User\Documents\MCF\ucrt64\bin\cmake.exe -E rm -f CMakeFiles\LuaScript.dir/objects.a
+C:\Users\User\Documents\MCF\ucrt64\bin\ar.exe qc CMakeFiles\LuaScript.dir/objects.a @CMakeFiles\LuaScript.dir\objects1.rsp
+C:\Users\User\Documents\MCF\ucrt64\bin\g++.exe -O3 -DNDEBUG -shared -o LuaScript.dll -Wl,--out-implib,libLuaScript.dll.a -Wl,--major-image-version,0,--minor-image-version,0 -Wl,--whole-archive CMakeFiles\LuaScript.dir/objects.a -Wl,--no-whole-archive @CMakeFiles\LuaScript.dir\linkLibs.rsp

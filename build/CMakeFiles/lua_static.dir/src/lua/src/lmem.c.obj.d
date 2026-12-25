@@ -1,0 +1,30 @@
+CMakeFiles/lua_static.dir/src/lua/src/lmem.c.obj: \
+ C:\LuaScript-master\src\lua\src\lmem.c \
+ C:\LuaScript-master\src\lua\src\lprefix.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stddef.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/stddef.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/crtdefs.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/corecrt.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_mac.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_secapi.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/vadefs.h \
+ C:\LuaScript-master\src\lua\src\lua.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/stdarg.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/_mingw_stdarg.h \
+ C:\LuaScript-master\src\lua\src\luaconf.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h \
+ C:/Users/User/Documents/MCF/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.1/include/syslimits.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/limits.h \
+ C:\LuaScript-master\src\lua\src\ldebug.h \
+ C:\LuaScript-master\src\lua\src\lstate.h \
+ C:\LuaScript-master\src\lua\src\lobject.h \
+ C:\LuaScript-master\src\lua\src\llimits.h \
+ C:\LuaScript-master\src\lua\src\ltm.h \
+ C:\LuaScript-master\src\lua\src\lzio.h \
+ C:\LuaScript-master\src\lua\src\lmem.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/signal.h \
+ C:/Users/User/Documents/MCF/ucrt64/include/pthread_signal.h \
+ C:\LuaScript-master\src\lua\src\ldo.h \
+ C:\LuaScript-master\src\lua\src\lgc.h

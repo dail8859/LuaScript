@@ -150,6 +150,7 @@ static bool Exists(const char *fileName) {
 
 static NppExtensionAPI *host = 0;
 static lua_State *luaState = 0;
+static int currentScriptId = 0;
 static bool luaDisabled = false;
 static std::string extensionScript;
 static bool tracebackEnabled = true;
@@ -278,19 +279,23 @@ static int cf_npp_add_callback_single(lua_State *L) {
 	lua_gettable(L, LUA_REGISTRYINDEX);
 	lua_getfield(L, -1, callback);
 	if (lua_isnil(L, -1)) {
-		lua_pop(L, 1); // the nil value
+		lua_pop(L, 1);
 		lua_newtable(L);
 		lua_setfield(L, -2, callback);
-		lua_getfield(L, -1, callback); // get the table back on top of the stack
+		lua_getfield(L, -1, callback);
 	}
 
-	// Get the length of the table
 	size_t len = lua_rawlen(L, -1);
 
-	lua_pushvalue(L, -3); // copy the callback function to the top of the stack
+	lua_createtable(L, 0, 2);
+	lua_pushvalue(L, 2); // callback function
+	lua_setfield(L, -2, "fn");
+	lua_pushinteger(L, currentScriptId);
+	lua_setfield(L, -2, "owner");
+
 	lua_seti(L, -2, len + 1);
 
-	lua_pop(L, 2); // callback tables
+	lua_pop(L, 2);
 
 	return 0;
 }
@@ -344,21 +349,22 @@ static int cf_npp_remove_callback(lua_State *L) {
 	lua_gettable(L, LUA_REGISTRYINDEX);
 	lua_getfield(L, -1, callback);
 	if (lua_isnil(L, -1)) {
-		// There haven't been any callbacks registered yet
 		lua_pushboolean(L, 0);
 		return 1;
 	}
 
-	// Iterate the callback table to see if the function is registered
 	lua_pushnil(L);
 	while (lua_next(L, -2) != 0) {
-		if (lua_rawequal(L, -1, 2) == 1) {
-			idx = (int)lua_tointeger(L, -2);
-			// remove the key and value
-			lua_pop(L, 2);
-			break;
+		if (lua_istable(L, -1)) {
+			lua_getfield(L, -1, "fn");
+			bool eq = (lua_rawequal(L, -1, 2) == 1);
+			lua_pop(L, 1);
+			if (eq) {
+				idx = (int)lua_tointeger(L, -2);
+				lua_pop(L, 2);
+				break;
+			}
 		}
-		// remove the value; keep 'key' for next iteration
 		lua_pop(L, 1);
 	}
 
@@ -366,14 +372,14 @@ static int cf_npp_remove_callback(lua_State *L) {
 		lua_getglobal(L, "table");
 		lua_getfield(L, -1, "remove");
 		lua_remove(L, -2);
-		lua_pushvalue(L, -2); // the callback table
+		lua_pushvalue(L, -2);
 		lua_pushinteger(L, idx);
-		lua_call(L, 2, 0); // call "table.remove(callback, idx)" and ignore return
+		lua_call(L, 2, 0);
 
-		lua_pushboolean(L, 1); // Yay it was removed
+		lua_pushboolean(L, 1);
 	}
 	else {
-		lua_pushboolean(L, 0); // Not found, oh well
+		lua_pushboolean(L, 0);
 	}
 
 	return 1;
@@ -407,11 +413,14 @@ static void CALLBACK timercallback(HWND hwnd, UINT uMsg, UINT_PTR idEvent, DWORD
 	}
 
 	lua_geti(luaState, -1, idEvent);
-	lua_pushinteger(luaState, idEvent);
-	call_function(luaState, 1, true);
-	lua_settop(luaState, 0); // Make sure it is cleared
-
-	return;
+	if (lua_istable(luaState, -1)) {
+		lua_getfield(luaState, -1, "fn");
+		lua_remove(luaState, -2);
+		lua_pushinteger(luaState, idEvent);
+		call_function(luaState, 1, true);
+	}
+	lua_settop(luaState, 0);
+	return; 
 }
 
 static int cf_npp_starttimer(lua_State *L) {
@@ -431,13 +440,18 @@ static int cf_npp_starttimer(lua_State *L) {
 	lua_pushliteral(L, "Npp_Timers");
 	lua_gettable(L, LUA_REGISTRYINDEX);
 	if (lua_isnil(L, -1)) {
-		lua_pop(L, 1); // the nil value
+		lua_pop(L, 1);
 		lua_newtable(L);
 		lua_setfield(L, LUA_REGISTRYINDEX, "Npp_Timers");
-		lua_getfield(L, LUA_REGISTRYINDEX, "Npp_Timers"); // get the table back on top of the stack
+		lua_getfield(L, LUA_REGISTRYINDEX, "Npp_Timers");
 	}
 
-	lua_pushvalue(L, 2); // the function
+	lua_createtable(L, 0, 2);
+	lua_pushvalue(L, 2); // function
+	lua_setfield(L, -2, "fn");
+	lua_pushinteger(L, currentScriptId);
+	lua_setfield(L, -2, "owner");
+
 	lua_seti(L, -2, timer_id);
 
 	lua_pushinteger(L, timer_id);
@@ -445,7 +459,7 @@ static int cf_npp_starttimer(lua_State *L) {
 }
 
 static int cf_npp_stoptimer(lua_State *L) {
-	int timer_id = static_cast<int>(luaL_checkinteger(L, 1));
+	int timer_id = luaL_checkinteger(L, 1);
 
 	KillTimer(NULL, timer_id);
 
@@ -646,8 +660,8 @@ static int cf_pane_textrange(lua_State *L) {
 	NppExtensionAPI::Pane p = check_pane_object(L, 1);
 
 	if (lua_gettop(L) >= 3) {
-		intptr_t cpMin = static_cast<intptr_t>(luaL_checkinteger(L, 2));
-		intptr_t cpMax = static_cast<intptr_t>(luaL_checkinteger(L, 3));
+		int cpMin = luaL_checkinteger(L, 2);
+		int cpMax = luaL_checkinteger(L, 3);
 
 		if (cpMax >= 0) {
 			char *range = host->Range(p, cpMin, cpMax);
@@ -668,7 +682,7 @@ static int cf_pane_textrange(lua_State *L) {
 
 static int cf_pane_insert(lua_State *L) {
 	NppExtensionAPI::Pane p = check_pane_object(L, 1);
-	intptr_t pos = static_cast<intptr_t>(luaL_checkinteger(L, 2));
+	int pos = luaL_checkinteger(L, 2);
 	const char *s = luaL_checkstring(L, 3);
 	host->Insert(p, pos, s);
 	return 0;
@@ -676,8 +690,8 @@ static int cf_pane_insert(lua_State *L) {
 
 static int cf_pane_remove(lua_State *L) {
 	NppExtensionAPI::Pane p = check_pane_object(L, 1);
-	intptr_t cpMin = static_cast<intptr_t>(luaL_checkinteger(L, 2));
-	intptr_t cpMax = static_cast<intptr_t>(luaL_checkinteger(L, 3));
+	int cpMin = luaL_checkinteger(L, 2);
+	int cpMax = luaL_checkinteger(L, 3);
 	host->Remove(p, cpMin, cpMax);
 	return 0;
 }
@@ -759,10 +773,10 @@ static int cf_pane_findtext(lua_State *L) {
 
 struct PaneMatchObject {
 	NppExtensionAPI::Pane pane;
-	intptr_t startPos;
-	intptr_t endPos;
+	int startPos;
+	int endPos;
 	int flags; // this is really part of the state, but is kept here for convenience
-	intptr_t endPosOrig; // has to do with preventing infinite loop on a 0-length match
+	int endPosOrig; // has to do with preventing infinite loop on a 0-length match
 };
 
 static int cf_match_replace(lua_State *L) {
@@ -1048,26 +1062,31 @@ static bool CallNamedFunction(const char *name, const char *varfmt, ...) {
 		if (lua_istable(luaState, -1)) {
 			lua_pushnil(luaState); /* first key */
 			while (lua_next(luaState, -2) != 0) {
-				if (varfmt) {
-					// Push all the variables
-					va_list vl;
-					va_start(vl, varfmt);
-					const char *type = varfmt;
-					while (*type) {
-						switch (*type++) {
-						case 's': lua_pushstring(luaState, va_arg(vl, char *)); break;
-						case 'i': lua_pushinteger(luaState, va_arg(vl, lua_Integer)); break;
-						case 'b': lua_pushboolean(luaState, va_arg(vl, int)); break;
-						default: raise_error(luaState, varfmt);
+				if (lua_istable(luaState, -1)) {
+					lua_getfield(luaState, -1, "fn");
+					lua_remove(luaState, -2); // убираем обёртку, оставляем саму функцию на вершине стека
+
+					if (varfmt) {
+						va_list vl;
+						va_start(vl, varfmt);
+						const char *type = varfmt;
+						while (*type) {
+							switch (*type++) {
+							case 's': lua_pushstring(luaState, va_arg(vl, char *)); break;
+							case 'i': lua_pushinteger(luaState, va_arg(vl, lua_Integer)); break;
+							case 'b': lua_pushboolean(luaState, va_arg(vl, int)); break;
+							default: raise_error(luaState, varfmt);
+							}
 						}
+						va_end(vl);
 					}
-					va_end(vl);
+					handled = call_function(luaState, varfmt != NULL ? static_cast<int>(strlen(varfmt)) : 0);
+				} else {
+					lua_pop(luaState, 1);
 				}
-				handled = call_function(luaState, varfmt != NULL ? static_cast<int>(strlen(varfmt)) : 0);
-				// call_function removes the function for us, the key stays on the stack
 			}
 		}
-		lua_pop(luaState, 2); // the Npp_Callbacks table and the callback table
+		lua_pop(luaState, 2);
 	}
 	return handled;
 }
@@ -1077,7 +1096,7 @@ static int iface_function_helper(lua_State *L, const IFaceFunction &func) {
 
 	int arg = 2;
 
-	sptr_t params[2] = {0,0};
+	uint params[2] = {0,0};
 
 	char *stringResult = 0;
 	wchar_t *wstringResult = 0;
@@ -1086,7 +1105,7 @@ static int iface_function_helper(lua_State *L, const IFaceFunction &func) {
 	int loopParamCount = 2;
 
 	if (func.paramType[0] == iface_length && func.paramType[1] == iface_string) {
-		params[0] = static_cast<sptr_t>(lua_rawlen(L, arg));
+		params[0] = lua_rawlen(L, arg);
 		params[1] = SptrFromString(params[0] ? lua_tostring(L, arg) : "");
 		loopParamCount = 0;
 	} else if ((func.paramType[1] == iface_stringresult) || (func.returnType == iface_stringresult) ||
@@ -1115,8 +1134,8 @@ static int iface_function_helper(lua_State *L, const IFaceFunction &func) {
 				nppstrparams[i] = GUI::StringFromUTF8(s ? s : "");
 				params[i] = reinterpret_cast<sptr_t>(nppstrparams[i].c_str());
 			} else if (func.paramType[i] == iface_keymod) {
-				int keycode = static_cast<int>(luaL_checkinteger(L, arg++)) & 0xFFFF;
-				int modifiers = static_cast<int>(luaL_checkinteger(L, arg++)) & (SCMOD_SHIFT|SCMOD_CTRL|SCMOD_ALT);
+				int keycode = luaL_checkinteger(L, arg++) & 0xFFFF;
+				int modifiers = luaL_checkinteger(L, arg++) & (SCMOD_SHIFT|SCMOD_CTRL|SCMOD_ALT);
 				params[i] = keycode | (modifiers<<16);
 			} else if (func.paramType[i] == iface_bool) {
 				params[i] = lua_toboolean(L, arg++);
@@ -1127,7 +1146,7 @@ static int iface_function_helper(lua_State *L, const IFaceFunction &func) {
 	}
 
 	if (needStringResult != none) {
-		sptr_t stringResultLen;
+		uint stringResultLen;
 		if (needStringResult == string) {
 			stringResultLen = host->Send(p, func.value, params[0], 0);
 			if (stringResultLen > 0) {
@@ -1261,7 +1280,7 @@ static int push_iface_function(lua_State *L, const char *name, IFaceTableInterfa
 	auto func = iface->FindFunction(name);
 	if (func != nullptr) {
 		if (IFaceFunctionIsScriptable(*func)) {
-			lua_pushlightuserdata(L, (void*)func);
+			lua_pushlightuserdata(L, const_cast<IFaceFunction*>(func));
 			lua_pushcclosure(L, cf_pane_iface_function, 1);
 
 			// Since Lua experts say it is inefficient to create closures / cfunctions
@@ -1691,50 +1710,65 @@ bool LuaExtension::Finalise() {
 	return false;
 }
 
-bool LuaExtension::RunString(const char *s, bool clearStack) {
+bool LuaExtension::RunString(const char *s, bool clearStack, const char *chunkName, int scriptId) {
 	if (luaState || InitGlobalScope()) {
-		int status = luaL_loadbuffer(luaState, s, strlen(s), "=File");
+		int prevScriptId = currentScriptId;
+		currentScriptId = scriptId;
+
+		int status = luaL_loadbuffer(luaState, s, strlen(s), chunkName);
 
 		if (status == LUA_OK) {
 			status = lua_pcall(luaState, 0, LUA_MULTRET, 0);
 		}
 
+		currentScriptId = prevScriptId;
+
 		if (status != LUA_OK) {
-			// Print an error message
 			if (clearStack) {
-				// Should probably use a separate flag instead of clearStack...oh well
 				host->TraceError(lua_tostring(luaState, -1));
 				host->TraceError("\r\n");
 			}
-			lua_settop(luaState, 0); /* clear stack */
+			lua_settop(luaState, 0);
 			return false;
 		}
 
 		if (clearStack)
-			lua_settop(luaState, 0); /* clear stack */
+			lua_settop(luaState, 0);
 	}
 
 	return true;
 }
 
-bool LuaExtension::RunFile(const wchar_t *filename) {
-	std::ifstream filestream(filename, std::ios::in | std::ios::binary);
-	std::string buff;
+bool LuaExtension::RunFile(const wchar_t *filename, int scriptId) {
+	HANDLE hFile = CreateFileW(filename, GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, NULL);
+	if (hFile == INVALID_HANDLE_VALUE) {
+		return true; // Файла нет — как и в оригинале, не считаем это ошибкой
+	}
 
-	if (!filestream.is_open()) return true; // this is ok since nothing actually "failed"
+	LARGE_INTEGER fileSize;
+	if (!GetFileSizeEx(hFile, &fileSize) || fileSize.QuadPart == 0) {
+		CloseHandle(hFile);
+		return true;
+	}
 
-	filestream.seekg(0, std::ios::end);
-	buff.reserve((size_t)filestream.tellg());
-	filestream.seekg(0, std::ios::beg);
+	std::string buff(static_cast<size_t>(fileSize.QuadPart), '\0');
+	DWORD bytesRead = 0;
+	BOOL ok = ReadFile(hFile, &buff[0], static_cast<DWORD>(buff.size()), &bytesRead, NULL);
+	CloseHandle(hFile);
 
-	buff.assign(std::istreambuf_iterator<char>(filestream), std::istreambuf_iterator<char>());
-	filestream.close();
+	if (!ok) return false;
+	buff.resize(bytesRead);
 
-	// Skip the UTF-8-BOM
-	int idx = 0;
+	// Пропускаем UTF-8 BOM, если есть
+	size_t idx = 0;
 	if (buff.compare(0, 3, "\xEF\xBB\xBF") == 0) idx = 3;
 
-	return RunString(&buff.c_str()[idx]);
+	// Формируем читаемое имя чанка для консоли (например, "=AutoLists.lua")
+	const wchar_t *baseName = wcsrchr(filename, L'\\');
+	baseName = baseName ? baseName + 1 : filename;
+	std::string chunkName = "=" + GUI::UTF8FromString(baseName);
+
+	return RunString(&buff.c_str()[idx], true, chunkName.c_str(), scriptId);
 }
 
 bool LuaExtension::OnExecute(const char *s) {
@@ -1819,6 +1853,77 @@ bool LuaExtension::OnExecute(const char *s) {
 	return true;
 }
 
+bool LuaExtension::UnloadScript(int scriptId)
+{
+	if (!luaState || scriptId <= 0) return false;
+
+	bool removedAny = false;
+
+	// 1. Удаляем все коллбэки, принадлежащие scriptId
+	lua_pushliteral(luaState, "Npp_Callbacks");
+	lua_gettable(luaState, LUA_REGISTRYINDEX);
+	if (lua_istable(luaState, -1)) {
+		lua_pushnil(luaState);
+		while (lua_next(luaState, -2) != 0) {
+			if (lua_istable(luaState, -1)) {
+				size_t len = lua_rawlen(luaState, -1);
+				size_t writeIdx = 1;
+				for (size_t readIdx = 1; readIdx <= len; ++readIdx) {
+					lua_rawgeti(luaState, -1, readIdx);
+					lua_getfield(luaState, -1, "owner");
+					int owner = static_cast<int>(lua_tointeger(luaState, -1));
+					lua_pop(luaState, 1); // снимаем owner
+
+					if (owner == scriptId) {
+						lua_pop(luaState, 1); // снимаем запись (она удаляется)
+						removedAny = true;
+					} else {
+						if (writeIdx != readIdx) {
+							lua_rawseti(luaState, -2, writeIdx);
+						} else {
+							lua_pop(luaState, 1);
+						}
+						writeIdx++;
+					}
+				}
+				// Затираем хвост массива после сдвига
+				for (size_t i = writeIdx; i <= len; ++i) {
+					lua_pushnil(luaState);
+					lua_rawseti(luaState, -2, i);
+				}
+			}
+			lua_pop(luaState, 1); // снимаем таблицу события, ключ оставляем
+		}
+	}
+	lua_pop(luaState, 1); // снимаем Npp_Callbacks
+
+	// 2. Останавливаем и удаляем все таймеры, принадлежащие scriptId
+	lua_pushliteral(luaState, "Npp_Timers");
+	lua_gettable(luaState, LUA_REGISTRYINDEX);
+	if (lua_istable(luaState, -1)) {
+		lua_pushnil(luaState);
+		while (lua_next(luaState, -2) != 0) {
+			if (lua_istable(luaState, -1)) {
+				lua_getfield(luaState, -1, "owner");
+				int owner = lua_tointeger(luaState, -1);
+				lua_pop(luaState, 1);
+
+				if (owner == scriptId) {
+					uint timer_id = lua_tointeger(luaState, -2);
+					KillTimer(NULL, timer_id);
+					lua_pushnil(luaState);
+					lua_rawseti(luaState, -4, timer_id); // Npp_Timers[timer_id] = nil
+					removedAny = true;
+				}
+			}
+			lua_pop(luaState, 1);
+		}
+	}
+	lua_pop(luaState, 1); // снимаем Npp_Timers
+
+	return removedAny;
+}
+
 std::vector<std::string> LuaExtension::ExecuteAndReturnList(const char * s) {
 	if (!RunString(s, false)) {
 		return std::vector<std::string>();
@@ -1843,8 +1948,8 @@ std::string LuaExtension::ExecuteAndReturnString(const char * s) {
 		return std::string();
 	}
 
-	std::string string;
-
+	std::string string; 
+	
 	if (lua_gettop(luaState) > 0) {
 		if (lua_type(luaState, -1) == LUA_TSTRING) {
 			string = luaL_checkstring(luaState, -1);
@@ -1896,15 +2001,15 @@ void LuaExtension::CallShortcut(int id) {
 
 // Similar to StyleContext class in Scintilla
 struct StylingContext {
-	uintptr_t startPos;
-	intptr_t lengthDoc;
+	int startPos;
+	int lengthDoc;
 	int initStyle;
 	StyleWriter *styler;
 
-	uintptr_t endPos;
-	uintptr_t endDoc;
+	int endPos;
+	int endDoc;
 
-	uintptr_t currentPos;
+	int currentPos;
 	bool atLineStart;
 	bool atLineEnd;
 	int state;
@@ -1920,43 +2025,43 @@ struct StylingContext {
 	}
 
 	void Colourize() {
-		intptr_t end = currentPos - 1;
-		if (end >= static_cast<intptr_t>(endDoc))
+		int end = currentPos - 1;
+		if (end >= endDoc)
 			end = endDoc - 1;
 		styler->ColourTo(end, state);
 	}
 
 	static int Line(lua_State *L) {
 		StylingContext *context = Context(L);
-		intptr_t position = (intptr_t)luaL_checkinteger(L, 2);
+		int position = luaL_checkinteger(L, 2);
 		lua_pushinteger(L, context->styler->GetLine(position));
 		return 1;
 	}
 
 	static int CharAt(lua_State *L) {
 		StylingContext *context = Context(L);
-		intptr_t position = (intptr_t)luaL_checkinteger(L, 2);
+		int position = luaL_checkinteger(L, 2);
 		lua_pushinteger(L, context->styler->SafeGetCharAt(position));
 		return 1;
 	}
 
 	static int StyleAt(lua_State *L) {
 		StylingContext *context = Context(L);
-		intptr_t position = (intptr_t)luaL_checkinteger(L, 2);
+		int position = luaL_checkinteger(L, 2);
 		lua_pushinteger(L, context->styler->StyleAt(position));
 		return 1;
 	}
 
 	static int LevelAt(lua_State *L) {
 		StylingContext *context = Context(L);
-		intptr_t line = (intptr_t)luaL_checkinteger(L, 2);
+		int line = luaL_checkinteger(L, 2);
 		lua_pushinteger(L, context->styler->LevelAt(line));
 		return 1;
 	}
 
 	static int SetLevelAt(lua_State *L) {
 		StylingContext *context = Context(L);
-		intptr_t line = (intptr_t)luaL_checkinteger(L, 2);
+		int line = luaL_checkinteger(L, 2);
 		int level = (int)luaL_checkinteger(L, 3);
 		context->styler->SetLevel(line, level);
 		return 0;
@@ -1964,15 +2069,15 @@ struct StylingContext {
 
 	static int LineState(lua_State *L) {
 		StylingContext *context = Context(L);
-		intptr_t line = (intptr_t)luaL_checkinteger(L, 2);
+		int line = luaL_checkinteger(L, 2);
 		lua_pushinteger(L, context->styler->GetLineState(line));
 		return 1;
 	}
 
 	static int SetLineState(lua_State *L) {
 		StylingContext *context = Context(L);
-		intptr_t line = (intptr_t)luaL_checkinteger(L, 2);
-		int stateOfLine = (int)luaL_checkinteger(L, 3);
+		int line = luaL_checkinteger(L, 2);
+		int stateOfLine = luaL_checkinteger(L, 3);
 		context->styler->SetLineState(line, stateOfLine);
 		return 0;
 	}
@@ -1981,9 +2086,9 @@ struct StylingContext {
 	void GetNextChar() {
 		lenCurrent = lenNext;
 		lenNext = 1;
-		intptr_t nextPos = currentPos + lenCurrent;
-		unsigned char byteNext = static_cast<unsigned char>(styler->SafeGetCharAt(nextPos));
-		unsigned int nextSlot = (cursorPos + 1) % 3;
+		int nextPos = currentPos + lenCurrent;
+		uchar byteNext = static_cast<uchar>(styler->SafeGetCharAt(nextPos));
+		uint nextSlot = (cursorPos + 1) % 3;
 		memcpy(cursor[nextSlot], "\0\0\0\0\0\0\0\0", 8);
 		cursor[nextSlot][0] = byteNext;
 		if (codePage) {
@@ -2018,7 +2123,7 @@ struct StylingContext {
 			(currentPos >= endPos);
 	}
 
-	void StartStyling(uintptr_t startPos_, uintptr_t length, int initStyle_) {
+	void StartStyling(uint startPos_, uint length, int initStyle_) {
 		endDoc = styler->Length();
 		endPos = startPos_ + length;
 		if (endPos == endDoc)
@@ -2033,7 +2138,7 @@ struct StylingContext {
 		memcpy(cursor[0], "\0\0\0\0\0\0\0\0", 8);
 		memcpy(cursor[1], "\0\0\0\0\0\0\0\0", 8);
 		memcpy(cursor[2], "\0\0\0\0\0\0\0\0", 8);
-		styler->StartAt(startPos_, static_cast<char>(0xffu));
+		styler->StartAt(startPos_, 0xffu);
 		styler->StartSegment(startPos_);
 
 		GetNextChar();
@@ -2049,9 +2154,9 @@ struct StylingContext {
 
 	static int StartStyling(lua_State *L) {
 		StylingContext *context = Context(L);
-		uintptr_t startPosStyle = (uintptr_t)luaL_checkinteger(L, 2);
-		uintptr_t lengthStyle = (uintptr_t)luaL_checkinteger(L, 3);
-		int initialStyle = (int)luaL_checkinteger(L, 4);
+		int startPosStyle = luaL_checkinteger(L, 2);
+		int lengthStyle = luaL_checkinteger(L, 3);
+		int initialStyle = luaL_checkinteger(L, 4);
 		context->StartStyling(startPosStyle, lengthStyle, initialStyle);
 		return 0;
 	}
@@ -2164,26 +2269,28 @@ struct StylingContext {
 		return 1;
 	}
 
-	bool Match(const char *s) {
-		for (int n = 0; *s; n++) {
-			if (*s != styler->SafeGetCharAt(currentPos + n))
-				return false;
-			s++;
+	bool Match(const char *s, size_t slen) {
+		int len = styler->Length(); 
+		for (int n = 0; n < slen; ++n) {
+			int pos = currentPos + n;
+			if (pos >= len) return false;
+			if (s[n] != styler->SafeGetCharAt(pos)) return false;
 		}
 		return true;
 	}
 
 	static int Match(lua_State *L) {
 		StylingContext *context = Context(L);
-		const char *s = luaL_checkstring(L, 2);
-		lua_pushboolean(L, context->Match(s));
+		size_t slen = 0;
+		const char *s = luaL_checklstring(L, 2, &slen);
+		lua_pushboolean(L, context->Match(s, slen));
 		return 1;
 	}
 
 	void PushMethod(lua_State *L, lua_CFunction fn, const char *name) {
 		lua_pushlightuserdata(L, this);
 		lua_pushcclosure(L, fn, 1);
-		lua_setfield(luaState, -2, name);
+		lua_setfield(L, -2, name);
 	}
 };
 
@@ -2195,6 +2302,9 @@ bool LuaExtension::OnStyle(uintptr_t startPos, intptr_t lengthDoc, int initStyle
 		if (lua_istable(luaState, -1)) {
 			lua_pushnil(luaState); /* first key */
 			while (lua_next(luaState, -2) != 0) {
+				lua_getfield(luaState, -1, "fn");
+				lua_remove(luaState, -2); // заменяем таблицу-обёртку на саму функцию
+
 				StylingContext sc;
 				sc.startPos = startPos;
 				sc.lengthDoc = lengthDoc;
@@ -2204,50 +2314,37 @@ bool LuaExtension::OnStyle(uintptr_t startPos, intptr_t lengthDoc, int initStyle
 
 				lua_newtable(luaState);
 
-				lua_pushstring(luaState, "startPos");
-				lua_pushinteger(luaState, startPos);
-				lua_settable(luaState, -3);
+				// Заполнение параметров контекста (startPos, lengthDoc, initStyle)
+				lua_pushstring(luaState, "startPos"); lua_pushinteger(luaState, startPos); lua_settable(luaState, -3);
+				lua_pushstring(luaState, "lengthDoc"); lua_pushinteger(luaState, lengthDoc); lua_settable(luaState, -3);
+				lua_pushstring(luaState, "initStyle"); lua_pushinteger(luaState, initStyle); lua_settable(luaState, -3);
 
-				lua_pushstring(luaState, "lengthDoc");
-				lua_pushinteger(luaState, lengthDoc);
-				lua_settable(luaState, -3);
-
-				lua_pushstring(luaState, "initStyle");
-				lua_pushinteger(luaState, initStyle);
-				lua_settable(luaState, -3);
-
-				//lua_pushstring(luaState, "language");
-				//std::string lang = host->Property("Language");
-				//lua_pushstring(luaState, lang.c_str());
-				//lua_settable(luaState, -3);
-
-				sc.PushMethod(luaState, StylingContext::Line, "Line");
-				sc.PushMethod(luaState, StylingContext::CharAt, "CharAt");
-				sc.PushMethod(luaState, StylingContext::StyleAt, "StyleAt");
-				sc.PushMethod(luaState, StylingContext::LevelAt, "LevelAt");
-				sc.PushMethod(luaState, StylingContext::SetLevelAt, "SetLevelAt");
-				sc.PushMethod(luaState, StylingContext::LineState, "LineState");
-				sc.PushMethod(luaState, StylingContext::SetLineState, "SetLineState");
-
-				sc.PushMethod(luaState, StylingContext::StartStyling, "StartStyling");
-				sc.PushMethod(luaState, StylingContext::EndStyling, "EndStyling");
-				sc.PushMethod(luaState, StylingContext::More, "More");
-				sc.PushMethod(luaState, StylingContext::Forward, "Forward");
-				sc.PushMethod(luaState, StylingContext::Position, "Position");
-				sc.PushMethod(luaState, StylingContext::AtLineStart, "AtLineStart");
-				sc.PushMethod(luaState, StylingContext::AtLineEnd, "AtLineEnd");
-				sc.PushMethod(luaState, StylingContext::State, "State");
-				sc.PushMethod(luaState, StylingContext::SetState, "SetState");
-				sc.PushMethod(luaState, StylingContext::ForwardSetState, "ForwardSetState");
-				sc.PushMethod(luaState, StylingContext::ChangeState, "ChangeState");
-				sc.PushMethod(luaState, StylingContext::Current, "Current");
-				sc.PushMethod(luaState, StylingContext::Next, "Next");
-				sc.PushMethod(luaState, StylingContext::Previous, "Previous");
-				sc.PushMethod(luaState, StylingContext::Token, "Token");
-				sc.PushMethod(luaState, StylingContext::Match, "Match");
+				// Явная регистрация всех методов StylingContext
+				sc.PushMethod(luaState, StylingContext::Line,             "Line");
+				sc.PushMethod(luaState, StylingContext::CharAt,           "CharAt");
+				sc.PushMethod(luaState, StylingContext::StyleAt,          "StyleAt");
+				sc.PushMethod(luaState, StylingContext::LevelAt,          "LevelAt");
+				sc.PushMethod(luaState, StylingContext::SetLevelAt,       "SetLevelAt");
+				sc.PushMethod(luaState, StylingContext::LineState,        "LineState");
+				sc.PushMethod(luaState, StylingContext::SetLineState,     "SetLineState");
+				sc.PushMethod(luaState, StylingContext::StartStyling,     "StartStyling");
+				sc.PushMethod(luaState, StylingContext::EndStyling,       "EndStyling");
+				sc.PushMethod(luaState, StylingContext::More,             "More");
+				sc.PushMethod(luaState, StylingContext::Forward,          "Forward");
+				sc.PushMethod(luaState, StylingContext::Position,         "Position");
+				sc.PushMethod(luaState, StylingContext::AtLineStart,      "AtLineStart");
+				sc.PushMethod(luaState, StylingContext::AtLineEnd,        "AtLineEnd");
+				sc.PushMethod(luaState, StylingContext::State,            "State");
+				sc.PushMethod(luaState, StylingContext::SetState,         "SetState");
+				sc.PushMethod(luaState, StylingContext::ForwardSetState,  "ForwardSetState");
+				sc.PushMethod(luaState, StylingContext::ChangeState,      "ChangeState");
+				sc.PushMethod(luaState, StylingContext::Current,          "Current");
+				sc.PushMethod(luaState, StylingContext::Next,             "Next");
+				sc.PushMethod(luaState, StylingContext::Previous,         "Previous");
+				sc.PushMethod(luaState, StylingContext::Token,            "Token");
+				sc.PushMethod(luaState, StylingContext::Match,            "Match");
 
 				call_function(luaState, 1);
-				// call_function removes the function for us, the key stays on the stack
 				lua_pop(luaState, 1); // remove the key
 
 				break; // Only use the first styler, all others are ignored

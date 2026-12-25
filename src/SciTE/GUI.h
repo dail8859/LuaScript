@@ -153,7 +153,7 @@ public:
 	bool CanCall() const {
 		return wid && fn && ptr;
 	}
-	intptr_t Call(unsigned int msg, uptr_t wParam=0, sptr_t lParam=0) {
+	uint Call(unsigned int msg, uptr_t wParam=0, sptr_t lParam=0) {
 		switch (msg) {
 		case SCI_CREATEDOCUMENT:
 		case SCI_CREATELOADER:

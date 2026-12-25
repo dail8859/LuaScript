@@ -45,8 +45,9 @@ public:
 	bool Finalise();
 
 	// Helper methods
-	bool RunString(const char *s, bool clearStack = true);
-	bool RunFile(const wchar_t *filename);
+	bool RunString(const char *s, bool clearStack = true, const char *chunkName = "=File", int scriptId = 0);
+	bool RunFile(const wchar_t *filename, int scriptId = 0);
+	bool UnloadScript(int scriptId);
 	bool OnExecute(const char *s);
 	std::vector<std::string> ExecuteAndReturnList(const char *s);
 	std::string ExecuteAndReturnString(const char * s);
