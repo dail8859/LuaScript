@@ -1,4 +1,4 @@
-# LuaScript
+# LuaScript 0.2
 
 Плагин добавляющий поддержку Lua скриптов в Notepad++
 
